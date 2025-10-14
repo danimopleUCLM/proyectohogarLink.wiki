@@ -1,13 +1,11 @@
 # **Características principales**
 
 
-1.Tipo de aplicación:
-
+1. Tipo de aplicación:
 Plataforma web orientada a la gestión de alquileres y reservas de inmuebles.
 
 
 1. Arquitectura:
-
 Basada en una arquitectura en 3 capas (presentación, negocio y persistencia), con una estructura modular que facilita el mantenimiento y la evolución del sistema.
 
 1. Gestión de datos:
