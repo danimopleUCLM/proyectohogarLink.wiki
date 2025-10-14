@@ -1,9 +1,6 @@
-## 🧭 Pages
-
-- **[Home](Home)**  
+# - **[Home](Home)**  
   Wiki Delivery
   - 📝 [Descripción del Proyecto](Descripción-del-Proyecto)
   - 🚀 [Características Principales](Características-Principales)
-  - 📁 [Estructura de la Wiki](Estructura-de-la-Wiki)
+  - 📁 [Estructura](Estructura)
   - 🛠️ [Tecnologías Utilizadas](Tecnologías-Utilizadas)
-  - 📜 [Licencia](Licencia)
