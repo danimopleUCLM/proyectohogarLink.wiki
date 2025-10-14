@@ -33,7 +33,7 @@
 ### [Sprint 1](Sprint-1)
 * **[Inicio del Sprint 1](Inicio-del-Sprint-1)**
 * **[Fin del Sprint 1](Fin-del-Sprint-1)**
-* **[Sprint 1: Objetivos y Planificación](Sprint-1:-Objetivos-y-Planificación)**
+* **[Sprint 1: Objetivos y Planificación](Sprint-1-Objetivos-y-Planificación)**
   * [Duración](Duración)
   * [Objetivo del Sprint](Objetivo-del-Sprint)
 * **[Funcionalidades Planificadas](Funcionalidades-Planificadas)**
