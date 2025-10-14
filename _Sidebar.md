@@ -1,9 +1,9 @@
 ### [Home](Home)
-* 📄 **[Descripción del Proyecto](Descripción-del-Proyecto)**
-* 🚀 **[Características Principales](Características-Principales)**
-* 📁 **[Estructura de la Wiki](Estructura-de-la-Wiki)**
-* 🛠️ **[Tecnologías Utilizadas](Tecnologías-Utilizadas)**
-* 📜 **[Licencia](Licencia)**
+*  **[Descripción del Proyecto](Descripción-del-Proyecto)**
+*  **[Características Principales](Características-Principales)**
+*  **[Estructura de la Wiki](Estructura-de-la-Wiki)**
+*  **[Tecnologías Utilizadas](Tecnologías-Utilizadas)**
+*  **[Licencia](Licencia)**
 
 ---
 
@@ -20,3 +20,11 @@
 * **[Inquilino](Inquilino)**
 * **[Propietario](Propietario)**
 * **[Seguridad y uso](Seguridad-y-uso)**
+
+---
+
+### [Plan de gestión de configuración](Plan-de-gestión-de-configuración)
+* **[Necesidades del usuario](Necesidades-del-usuario)**
+* **[Requisitos funcionales](Requisitos-funcionales)**
+* **[Requisitos-funcionales](Requisitos-no-funcionales)**
+* **[Mantenimiento del plan](Mantenimiento-del-plan)**
