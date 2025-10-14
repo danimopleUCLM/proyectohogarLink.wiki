@@ -8,7 +8,7 @@
 ---
 
 ### [Metodología de Desarrollo](Metodología-de-Desarrollo)
-* **Sprints Semanales:**
-* **Planificación y Tareas por Rol:**
-* **Control de Versiones:**
-* **Pruebas y Validación:**
+* **[Sprints](Sprints)**
+* **[Tareas por entidad](Tareas-por-entidad)**
+* **[Control de versiones](Control-de-versiones)**
+* **[Pruebas](Pruebas)**
