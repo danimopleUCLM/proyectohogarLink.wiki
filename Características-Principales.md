@@ -1,7 +1,7 @@
 # **Características principales**
 
 
-1. Tipo de aplicación:
+1.Tipo de aplicación:
 
 Plataforma web orientada a la gestión de alquileres y reservas de inmuebles.
 
