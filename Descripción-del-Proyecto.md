@@ -1,0 +1,1 @@
+El objetivo de este proyecto es desarrollar un sistema similar al de Airbnb donde personas particulares pueden reservar alojamientos de propietarios particulares. Esta página proporciona herramientas para dar de alta propiedades, alquilar viviendas, reservarlas. Está diseñada con tecnologías innovadoras como **Spring Boot**, **Thymeleaf** y (Base de datos que vayamos a utilizar)
