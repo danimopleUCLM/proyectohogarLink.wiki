@@ -26,3 +26,6 @@ Detecta código mal estructurado o malas prácticas (por ejemplo, variables sin 
 
 1. SpotBugs:
 Encuentra posibles errores lógicos o de seguridad en el código compilado (como null pointer, fugas de recursos, etc.).
+
+1. SqLite:
+Base de datos relacional ligera y embebida
