@@ -12,3 +12,11 @@
 * **[Tareas por entidad](Tareas-por-entidad)**
 * **[Control de versiones](Control-de-versiones)**
 * **[Pruebas](Pruebas)**
+
+---
+
+### [Objetivos](Objetivos)
+* **[Usuario](Usuario)**
+* **[Inquilino](Inquilino)**
+* **[Propietario](Propietario)**
+* **[Seguridad y uso](Seguridad-y-uso)**
