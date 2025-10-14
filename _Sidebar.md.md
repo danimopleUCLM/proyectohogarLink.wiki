@@ -1,6 +1,6 @@
 ### [Home](Home)
 
-  📄 **[Descripción del Proyecto](Descripción-del-Proyecto)** 
+  📄 **[Descripción](Descripción)**
 
   🚀 **[Características Principales](Características-Principales)**
 
