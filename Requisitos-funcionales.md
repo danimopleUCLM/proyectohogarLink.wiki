@@ -1,6 +1,7 @@
 # **Requisitos funcionales:**
 
 1.	Gestión de usuarios
+
 	El sistema debe permitir registrar, modificar y eliminar usuarios (propietarios e inquilinos), además debe validar credenciales de inicio de sesión.
 
 2.	Gestión de inmuebles
