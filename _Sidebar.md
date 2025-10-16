@@ -1,41 +1,34 @@
-## [Home](Home)
+<details open>
+  <summary>Descripción del Proyecto</summary>
 
----
+  - [Características Principales](Características-Principales)
+  - [Tecnologías Utilizadas](Tecnologías-Utilizadas)
+  - [Licencia](Licencia)
+</details>
 
-### [Descripción del Proyecto](Descripción-del-Proyecto)
-- [Características Principales](Características-Principales)
-- [Tecnologías Utilizadas](Tecnologías-Utilizadas)
-- [Licencia](Licencia)
+<details>
+  <summary>Metodología de Desarrollo</summary>
 
----
+  - [Sprints](Sprints)
+  - [Tareas por entidad](Tareas-por-entidad)
+  - [Control de versiones](Control-de-versiones)
+  - [Pruebas](Pruebas)
+</details>
 
-### [Metodología de Desarrollo](Metodología-de-Desarrollo)
-- [Sprints](Sprints)
-- [Tareas por entidad](Tareas-por-entidad)
-- [Control de versiones](Control-de-versiones)
-- [Pruebas](Pruebas)
+<details>
+  <summary>Objetivos</summary>
 
----
+  - [Usuario](Usuario)
+  - [Inquilino](Inquilino)
+  - [Propietario](Propietario)
+  - [Seguridad y uso](Seguridad-y-uso)
+</details>
 
-### [Objetivos](Objetivos)
-- [Usuario](Usuario)
-- [Inquilino](Inquilino)
-- [Propietario](Propietario)
-- [Seguridad y uso](Seguridad-y-uso)
+<details>
+  <summary>Plan de gestión de configuración</summary>
 
----
-
-### [Plan de gestión de configuración](Plan-de-gestión-de-configuración)
-- [Necesidades del usuario](Necesidades-del-usuario)
-- [Requisitos funcionales](Requisitos-funcionales)
-- [Requisitos no funcionales](Requisitos-no-funcionales)
-- [Mantenimiento del plan](Mantenimiento-del-plan)
-
----
-
-### Sprints
-- [Sprint 1](Sprint-1)
-- [Sprint 2](Sprint-2)
-- [Sprint 3](Sprint-3)
-- [Sprint 4](Sprint-4)
-- [Sprint 5](Sprint-5)
+  - [Necesidades del usuario](Necesidades-del-usuario)
+  - [Requisitos funcionales](Requisitos-funcionales)
+  - [Requisitos no funcionales](Requisitos-no-funcionales)
+  - [Mantenimiento del plan](Mantenimiento-del-plan)
+</details>
