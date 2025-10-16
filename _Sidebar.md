@@ -1,5 +1,5 @@
 <details open>
-  <summary>Descripción del Proyecto</summary>
+  <summary>## Descripción del Proyecto</summary>
 
   - [Características Principales](Características-Principales)
   - [Tecnologías Utilizadas](Tecnologías-Utilizadas)
