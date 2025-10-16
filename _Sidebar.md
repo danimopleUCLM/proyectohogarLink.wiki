@@ -31,32 +31,17 @@
 ---
 
 ### [Sprint 1](Sprint-1)
-* **[Sprint 1: Objetivos y Planificación](Sprint-1-Objetivos-y-Planificación)**
-  * [Duración](Duración)
-  * [Objetivo del Sprint](Objetivo-del-Sprint)
 
 ---
 
 ### [Sprint 2](Sprint-2)
-* **[Sprint 2: Objetivos y Planificación](Sprint-2-Objetivos-y-Planificación)**
-  * [Duración](Duración)
-  * [Objetivo del Sprint](Objetivo-del-Sprint)
 
 ---
 
 ### [Sprint 3](Sprint-3)
-* **[Sprint 3: Objetivos y Planificación](Sprint-3-Objetivos-y-Planificación)**
-  * [Duración](Duración)
-  * [Objetivo del Sprint](Objetivo-del-Sprint)
 ---
 
 ### [Sprint 4](Sprint-4)
-* **[Sprint 4: Objetivos y Planificación](Sprint-4-Objetivos-y-Planificación)**
-  * [Duración](Duración)
-  * [Objetivo del Sprint](Objetivo-del-Sprint)
 ---
 
 ### [Sprint 5](Sprint-5)
-* **[Sprint 5: Objetivos y Planificación](Sprint-5-Objetivos-y-Planificación)**
-  * [Duración](Duración)
-  * [Objetivo del Sprint](Objetivo-del-Sprint)
