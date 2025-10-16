@@ -1,1 +1,0 @@
-Son los usuarios que están en una vivienda de nuestra aplicación durante un tiempo X dependiendo de su reserva.
