@@ -85,3 +85,15 @@
 
 * Acción: Actualización de application.properties con credenciales de prueba.
 * Impacto: Cambio de entorno de ejecución, sin modificaciones estructurales.
+
+**Tabla resumen**
+| Versión | Fecha | Descripción breve | Impacto |
+|:--------:|:------:|:------------------|:--------|
+| **0.0.0** | 24 Sept | Subida inicial desde Eclipse | Base del proyecto |
+| **0.0.1** | 24 Sept | .gitignore | Configuración del repo |
+| **0.0.2** | 24 Sept | README inicial | Documentación |
+| **0.1.0** | 29 Sept | WebController + inicio.html | Primera vista funcional |
+| **0.2.0** | 29 Sept | Entidad Greeting + rutas `/greeting` | Formularios y resultados |
+| **0.3.0** | 1 Oct | Integración MongoDB | Dependencias nuevas |
+| **0.4.0** | 2 Oct | CRUD parcial con User | Nueva funcionalidad |
+| **0.4.2** | 2 Oct | Conexión MongoDB Atlas | Ejecución en la nube |
