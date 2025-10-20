@@ -1,12 +1,13 @@
-# Sprints
+## Metodología de desarrollo
 
+## Sprints Semanales
 El proyecto se organiza en ciclos cortos de una semana mas o menos (sprints). Cada sprint tiene objetivos claros y específicos, como la implementación de funcionalidades clave o la mejora de características existentes.
 
 Al inicio de cada sprint, el equipo revisa los objetivos de la semana y establece tareas a cumplir en función de las prioridades del proyecto.
 
-## Tareas por entidad
+## Tareas por rol
 
-### Control de versiones
+## Control de versiones
 **Versión 0.0.x - Inicialización del proyecto**
 
 **v0.0.0 — Subida del proyecto** (24 Sept)
@@ -107,4 +108,4 @@ Al inicio de cada sprint, el equipo revisa los objetivos de la semana y establec
 | **0.4.0** | 2 Oct | CRUD parcial con User | Nueva funcionalidad |
 | **0.4.2** | 2 Oct | Conexión MongoDB Atlas | Ejecución en la nube |
 
-### Pruebas
+### Pruebas y validación
