@@ -108,4 +108,4 @@ Al inicio de cada sprint, el equipo revisa los objetivos de la semana y establec
 | **0.4.0** | 2 Oct | CRUD parcial con User | Nueva funcionalidad |
 | **0.4.2** | 2 Oct | Conexión MongoDB Atlas | Ejecución en la nube |
 
-### Pruebas y validación
+## Pruebas y validación
