@@ -27,3 +27,9 @@
 * También notifica si ha habido una cancelación en la reserva
 
 ## Seguridad y uso
+
+* Implementar un sistema de autenticación robusto para proteger la información y operaciones de cada usuario registrado.
+
+* Asegurar una experiencia de usuario fluida y simple, con acceso a funcionalidades clave desde el primer acceso a la plataforma.
+
+* Estos objetivos buscan crear una plataforma de fácil acceso y uso, que optimice tanto el proceso de reservas de viviendas como las notificaciones a clientes y propietarios.
