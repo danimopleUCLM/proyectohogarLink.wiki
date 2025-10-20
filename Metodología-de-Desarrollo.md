@@ -116,3 +116,9 @@ Al inicio de cada sprint, el equipo revisa los objetivos de la semana y establec
 | **0.4.2** | 2 Oct | Conexión MongoDB Atlas | Ejecución en la nube |
 
 ## Pruebas y validación
+
+Cada semana se realizan pruebas de las nuevas funcionalidades para detectar y corregir errores.
+
+Las pruebas incluyen casos de uso específicos, pruebas unitarias, y pruebas de rendimiento para garantizar que el sistema funcione correctamente y de manera eficiente para cada rol.
+
+Esta metodología ágil permite al equipo adaptarse a cambios y asegurar un progreso continuo en el desarrollo de la plataforma, alcanzando de manera eficiente los objetivos planteados y priorizando las necesidades de los distintos tipos de usuarios.
