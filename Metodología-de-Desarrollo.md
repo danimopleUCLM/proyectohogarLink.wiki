@@ -1,11 +1,18 @@
 ## Metodología de desarrollo
 
+Para el desarrollo de esta aplicación web, se utiliza la metodología ágil, Scrum, que permite dividir el trabajo en iteraciones y adaptar el proyecto según los avances y retroalimentación obtenida en cada ciclo. La estructura principal de la metodología en este proyecto es la siguiente:
+
 ## Sprints Semanales
 El proyecto se organiza en ciclos cortos de una semana mas o menos (sprints). Cada sprint tiene objetivos claros y específicos, como la implementación de funcionalidades clave o la mejora de características existentes.
 
 Al inicio de cada sprint, el equipo revisa los objetivos de la semana y establece tareas a cumplir en función de las prioridades del proyecto.
 
 ## Tareas por rol
+**Clientes**: Se da prioridad al desarrollo de funcionalidades relacionadas con el flujo de reservas, selección de viviendas y detalles de reservas.
+
+**Viviendas**: Se planifica la interfaz de gestión del "menú" de la vivienda, permitiendo que los administradores actualicen precios y disponibilidad en tiempo real.
+
+**Administradores**: Se implementan funcionalidades de notificación, registro de reserva y cancelación de la misma, así como la recopilación de datos.
 
 ## Control de versiones
 **Versión 0.0.x - Inicialización del proyecto**
