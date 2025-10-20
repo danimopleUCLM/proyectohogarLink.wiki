@@ -12,4 +12,4 @@ Son los usuarios que están en una vivienda de nuestra aplicación durante un ti
 
 Es el propiertario/Administrador de una o mas viviendas las cuales estan dadas de alta en nuestra pagina web.
 
-### Seguridad y uso
+## Seguridad y uso
