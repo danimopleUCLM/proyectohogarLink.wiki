@@ -7,5 +7,104 @@ Al inicio de cada sprint, el equipo revisa los objetivos de la semana y establec
 ## Tareas por entidad
 
 ### Control de versiones
+**Versión 0.0.x - Inicialización del proyecto**
+
+**v0.0.0 — Subida del proyecto** (24 Sept)
+
+* Acción: Importación inicial del proyecto desde Eclipse.
+* Detalles: Configuración base del entorno y estructura del repositorio.
+* Impacto: Primer commit funcional.
+
+**v0.0.1 — .gitignore (24 Sept)**
+
+* Acción: Creación del archivo .gitignore.
+* Detalles: Exclusión de archivos del sistema operativo y logs.
+* Impacto: Sin cambios en el código ni funcionalidad.
+
+**v0.0.2 — Plan de desarrollo (README inicial) (24 Sept)**
+
+* Acción: Documentación inicial del proyecto.
+* Detalles: Planificación, estructura y primeros sprints.
+* Impacto: Solo documental.
+
+**Versión 1.1.x — Primera Funcionalidad Web**
+
+**v0.1.0 — WebController + inicio.html (29 Sept)**
+
+* Acción: Creación del primer controlador y vista.
+> Archivos añadidos:
+1. WebController.java
+1. inicio.html
+
+* Impacto: Primera funcionalidad accesible desde el navegador.
+
+**Versión 0.2.x — Formularios y Rutas Dinámicas**
+
+**v0.2.0 — Greeting.java, greeting.html y result.html (29 Sept)**
+
+* Acción: Incorporación de entidad, controladores y vistas para /greeting.
+> Archivos añadidos:
+1. Greeting.java
+1. greeting.html
+1. result.html
+
+* Impacto: Se añaden formularios y rutas dinámicas con @GetMapping y @PostMapping.
+
+**v0.2.1 — Actualización de README (29 Sept)**
+
+* Acción: Ampliación de la documentación (timeline de desarrollo).
+* Impacto: Solo documental; sin cambios en el código.
+
+**Versión 0.3.x — Integración con MongoDB**
+
+**v0.3.0 — Integración de dependencias MongoDB (1 Oct)**
+
+* Acción: Añadida dependencia spring-boot-starter-data-mongodb.
+* Configuración: Parámetros iniciales en application.properties.
+* Impacto: Preparación para MongoDB, sin alterar la ejecución actual.
+
+**v0.3.1 — Merge con feature/inicio-sesion (1 Oct)**
+
+* Acción: Fusión de ramas y pequeños ajustes en vistas y entidad Greeting.
+> Archivos modificados:
+1. greeting.java
+1. greeting.html
+1. result.html
+
+* Impacto: Integración estable; sin romper compatibilidad.
+
+**Versión 0.4.x — CRUD con Usuarios (MongoDB Atlas)**
+
+**v0.4.0 — Formulario User + conexión MongoDB local (2 Oct)**
+
+> Archivos añadidos:
+1. User.java
+1. UserRepository.java
+
+* Controladores: Nuevas rutas /users en WebController.java.
+* Impacto: CRUD parcial funcional.
+* Descripción: Permite insertar y listar usuarios desde MongoDB local.
+
+**v0.4.1 — Configuración MongoDB Atlas (2 Oct)**
+
+* Acción: Preparación del entorno para conexión con base de datos en la nube.
+* Impacto: No modifica la lógica del programa.
+
+**v0.4.2 — Conexión remota a MongoDB Atlas (2 Oct)**
+
+* Acción: Actualización de application.properties con credenciales de prueba.
+* Impacto: Cambio de entorno de ejecución, sin modificaciones estructurales.
+
+**Tabla resumen**
+| Versión | Fecha | Descripción breve | Impacto |
+|:--------:|:------:|:------------------|:--------|
+| **0.0.0** | 24 Sept | Subida inicial desde Eclipse | Base del proyecto |
+| **0.0.1** | 24 Sept | .gitignore | Configuración del repo |
+| **0.0.2** | 24 Sept | README inicial | Documentación |
+| **0.1.0** | 29 Sept | WebController + inicio.html | Primera vista funcional |
+| **0.2.0** | 29 Sept | Entidad Greeting + rutas `/greeting` | Formularios y resultados |
+| **0.3.0** | 1 Oct | Integración MongoDB | Dependencias nuevas |
+| **0.4.0** | 2 Oct | CRUD parcial con User | Nueva funcionalidad |
+| **0.4.2** | 2 Oct | Conexión MongoDB Atlas | Ejecución en la nube |
 
 ### Pruebas
