@@ -3,7 +3,7 @@
 Aquí encontrarás toda la información necesaria para comprender, contribuir y usar este sistema de alquiler de viviendas.
 
 # Descripción del Proyecto
-El objetivo de este proyecto es desarrollar un sistema similar al de Airbnb donde personas particulares pueden reservar alojamientos de propietarios particulares. Esta página proporciona herramientas para dar de alta propiedades, alquilar viviendas, reservarlas. Está diseñada con tecnologías innovadoras como Spring Boot, Thymeleaf y (Base de datos que vayamos a utilizar)
+El objetivo de este proyecto es desarrollar un sistema similar al de Airbnb donde personas particulares pueden reservar alojamientos de propietarios particulares. Esta página proporciona herramientas para dar de alta propiedades, alquilar viviendas, reservarlas. Está diseñada con tecnologías innovadoras como Spring Boot, Thymeleaf y SQLite
 
 ## Características Principales
 Tipo de aplicación: Plataforma web orientada a la gestión de alquileres y reservas de inmuebles.
