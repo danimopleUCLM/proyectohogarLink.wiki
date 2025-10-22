@@ -51,6 +51,6 @@ PMD: Detecta código mal estructurado o malas prácticas (por ejemplo, variables
 
 SpotBugs: Encuentra posibles errores lógicos o de seguridad en el código compilado (como null pointer, fugas de recursos, etc.).
 
-SqLite: Base de datos relacional ligera y embebida
+SqLite: Base de datos relacional ligera y embebida. La cual vamos a utilizar finalmente para nuestro proyecto HogarLink para gestionar los datos
 
 ### Licencia
