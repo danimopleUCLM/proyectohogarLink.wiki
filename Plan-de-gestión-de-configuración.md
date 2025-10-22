@@ -3,7 +3,9 @@ Necesidades para la Gestión de la Configuración
 
 La Gestión de la Configuración (GC) es un proceso fundamental para asegurar la integridad, calidad y trazabilidad del proyecto. Este documento describe las necesidades específicas que el sistema de GC debe satisfacer para el equipo de desarrollo y el éxito del proyecto.
 
-1. Control de Versiones y Colaboración
+
+**1. Control de Versiones y Colaboración**
+
 
 El proyecto es desarrollado por un equipo, por lo que es crucial gestionar el trabajo colaborativo de forma eficiente.
 
@@ -19,7 +21,7 @@ Necesidad: Prevenir la pérdida de trabajo y gestionar los conflictos al integra
 
 Solución: Se utilizarán los mecanismos de pull request y merge de GitHub para revisar e integrar los cambios de forma controlada.
 
-2. Gestión del Cambio
+**2. Gestión del Cambio**
 
 A medida que el proyecto evolucione, surgirán nuevas ideas, requisitos y errores que deberán ser gestionados formalmente.
 
@@ -27,7 +29,7 @@ Necesidad: Contar con un proceso formal para solicitar, evaluar, aprobar, implem
 
 Solución: Se utilizará GitHub Issues para registrar y dar seguimiento a todas las peticiones de cambio (Change Requests), asegurando que cada una sea analizada por el equipo antes de su implementación.
 
-3. Trazabilidad
+**3. Trazabilidad**
 
 Es vital poder rastrear la vida de un requisito desde su concepción hasta su implementación y prueba.
 
@@ -35,7 +37,7 @@ Necesidad: Vincular los requisitos funcionales y no funcionales con los componen
 
 Solución: Los commits en Git deberán hacer referencia al ID de la issue o tarea correspondiente en GitHub Projects. Esto permitirá trazar qué cambio de código implementa qué requisito o corrige qué error.
 
-4. Automatización de la Construcción e Integración
+**4. Automatización de la Construcción e Integración**
 
 El proceso de compilar, probar y empaquetar la aplicación debe ser fiable y repetible.
 
@@ -47,7 +49,7 @@ Necesidad: Asegurar la calidad del código de forma continua.
 
 Solución: El proceso de construcción se integrará con herramientas de análisis estático de código como SonarCloud, PMD y SpotBugs para detectar errores, vulnerabilidades y malas prácticas de forma temprana.
 
-5. Gestión de Entregas (Releases)
+**5. Gestión de Entregas (Releases)**
 
 El proyecto generará diferentes versiones del software que deben ser identificadas y gestionadas adecuadamente.
 
@@ -59,7 +61,7 @@ Necesidad: Poder recrear cualquier versión anterior del software en cualquier m
 
 Solución: Las líneas base (baselines) se definirán mediante etiquetas (tags) en Git, las cuales marcarán un conjunto específico de versiones de todos los componentes que conforman una release.
 
-6. Auditoría y Reporte
+**6. Auditoría y Reporte**
 
 El equipo y los responsables del proyecto necesitan visibilidad sobre el estado y la evolución del software.
 
@@ -115,13 +117,13 @@ Mantenimiento del Plan de Gestión de la Configuración
 
 Este documento establece el procedimiento para la revisión, actualización y comunicación de los cambios en el Plan de Gestión de la Configuración (PGC) a lo largo del ciclo de vida del proyecto. El objetivo es garantizar que el plan se mantenga relevante, eficaz y alineado con las necesidades cambiantes del proyecto.
 
-1. Responsabilidades
+**1. Responsabilidades**
 
 Responsable del Plan: El Jefe de Proyecto será el responsable final de mantener la integridad y actualidad del Plan de Gestión de la Configuración.
 
 Propuesta de Cambios: Cualquier miembro del equipo de desarrollo puede y debe proponer modificaciones al PGC si identifica oportunidades de mejora, ineficiencias en los procesos actuales o desviaciones respecto a lo planificado.
 
-2. Frecuencia de Revisión
+**2. Frecuencia de Revisión**
 
 El PGC es un documento vivo y debe adaptarse a la evolución del proyecto. Por ello, se establecen los siguientes puntos de revisión:
 
@@ -137,7 +139,7 @@ Una modificación en la estructura o roles del equipo de desarrollo.
 
 La finalización de un hito importante del proyecto.
 
-3. Proceso de Modificación del Plan
+**3. Proceso de Modificación del Plan**
 
 Para garantizar que los cambios en el PGC se realicen de forma controlada y transparente, se seguirá el siguiente proceso:
 
