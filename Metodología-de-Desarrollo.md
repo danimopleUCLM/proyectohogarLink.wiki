@@ -103,6 +103,35 @@ Al inicio de cada sprint, el equipo revisa los objetivos de la semana y establec
 * Acción: Actualización de application.properties con credenciales de prueba.
 * Impacto: Cambio de entorno de ejecución, sin modificaciones estructurales.
 
+**Versión 0.5.x — Pruebas de Conexión y Migración a SQLite**
+
+**v0.5.0 — Formulario de prueba y conexión MongoDB (2 Oct)**
+
+* Acción: Implementación de un formulario de prueba para conectarse a la base de datos de prueba.
+
+* Cambios principales:
+1. Creación de la entidad User y la interfaz UserRepository.
+1. Actualización de WebController para manejar los formularios Greeting y User.
+1. Nuevo formulario User en greeting.html para insertar y listar usuarios.
+1. Prueba de conexión con MongoDB local (spring.data.mongodb.uri=mongodb://localhost:27017/prueba).
+
+* Impacto: Se verifica la conexión entre Spring Boot y MongoDB, permitiendo almacenar y listar usuarios.
+
+**v0.5.1 — Actualización del README con sprints (14 Oct)**
+
+* Acción: Se amplía el README.md con información de planificación, versiones y tareas por sprint.
+* Impacto: Solo documental; sin cambios en el código.
+
+**v0.6.0 — Configuración y migración a SQLite (22–23 Oct)**
+
+* Acción: Configuración de la base de datos SQLite y adaptación del modelo de datos.
+
+* Cambios realizados:
+1. Creación de GreetingDAO.java (interfaz JpaRepository).
+1. Actualización de Greeting.java y User.java con anotaciones @Entity, @Id, @GeneratedValue.
+1. Verificación de persistencia y funcionamiento con SQLite.
+1. Impacto: Migración completa desde MongoDB a SQLite, manteniendo la funcionalidad de inserción y listado.
+
 **Tabla resumen**
 | Versión | Fecha | Descripción breve | Impacto |
 |:--------:|:------:|:------------------|:--------|
@@ -114,6 +143,10 @@ Al inicio de cada sprint, el equipo revisa los objetivos de la semana y establec
 | **0.3.0** | 1 Oct | Integración MongoDB | Dependencias nuevas |
 | **0.4.0** | 2 Oct | CRUD parcial con User | Nueva funcionalidad |
 | **0.4.2** | 2 Oct | Conexión MongoDB Atlas | Ejecución en la nube |
+| **0.5.0** | 2 Oct | Formulario de prueba + conexión MongoDB | Integración inicial de datos |
+| **0.5.1** | 14 Oct | Actualización README (sprints) | Documentación |
+| **0.6.0** | 22–23 Oct | Migración y configuración SQLite | Cambio de base de datos |
+
 
 ## Pruebas y validación
 
