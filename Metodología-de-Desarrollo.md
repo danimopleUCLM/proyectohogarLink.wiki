@@ -132,6 +132,13 @@ Al inicio de cada sprint, el equipo revisa los objetivos de la semana y establec
 1. Verificación de persistencia y funcionamiento con SQLite.
 1. Impacto: Migración completa desde MongoDB a SQLite, manteniendo la funcionalidad de inserción y listado.
 
+**v0.6.1 — Modificación del .gitignore para ignorar bases de datos (23 Oct)**
+
+* Acción:Se actualiza el archivo `.gitignore` para excluir archivos de base de datos del control de versiones.  
+* Detalles:Se añaden reglas específicas para ignorar ficheros `.db`, `.sqlite` y otros relacionados.  
+* Impacto:Mejora del mantenimiento del repositorio, evitando subir archivos locales innecesarios o sensibles.
+
+
 **Tabla resumen**
 | Versión | Fecha | Descripción breve | Impacto |
 |:--------:|:------:|:------------------|:--------|
@@ -146,7 +153,7 @@ Al inicio de cada sprint, el equipo revisa los objetivos de la semana y establec
 | **0.5.0** | 2 Oct | Formulario de prueba + conexión MongoDB | Integración inicial de datos |
 | **0.5.1** | 14 Oct | Actualización README (sprints) | Documentación |
 | **0.6.0** | 22–23 Oct | Migración y configuración SQLite | Cambio de base de datos |
-
+| **0.6.1** | 23 Oct | Modificación de '.gitignore' para ignorar bases de datos | Mantenimiento del repositorio |
 
 ## Pruebas y validación
 
