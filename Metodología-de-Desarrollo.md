@@ -134,9 +134,9 @@ Al inicio de cada sprint, el equipo revisa los objetivos de la semana y establec
 
 **v0.6.1 — Modificación del .gitignore para ignorar bases de datos (23 Oct)**
 
-* Acción:Se actualiza el archivo `.gitignore` para excluir archivos de base de datos del control de versiones.  
-* Detalles:Se añaden reglas específicas para ignorar ficheros `.db`, `.sqlite` y otros relacionados.  
-* Impacto:Mejora del mantenimiento del repositorio, evitando subir archivos locales innecesarios o sensibles.
+* Acción: Se actualiza el archivo `.gitignore` para excluir archivos de base de datos del control de versiones.  
+* Detalles: Se añaden reglas específicas para ignorar ficheros `.db`, `.sqlite` y otros relacionados.  
+* Impacto: Mejora del mantenimiento del repositorio, evitando subir archivos locales innecesarios o sensibles.
 
 
 **Tabla resumen**
