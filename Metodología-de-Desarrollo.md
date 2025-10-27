@@ -3,7 +3,7 @@
 Para el desarrollo de esta aplicación web, se utiliza la metodología ágil, Scrum, que permite dividir el trabajo en iteraciones y adaptar el proyecto según los avances y retroalimentación obtenida en cada ciclo. La estructura principal de la metodología en este proyecto es la siguiente:
 
 ## Sprints Semanales
-El proyecto se organiza en ciclos cortos de una semana o dos dependiendo de la acción a realizar (sprints). Cada sprint tiene objetivos claros y específicos, como la implementación de funcionalidades clave o la mejora de características existentes.
+El proyecto se organiza en ciclos cortos de una semana o dos (sprints) dependiendo de la acción a realizar . Cada sprint tiene objetivos claros y específicos, como la implementación de funcionalidades clave o la mejora de características existentes.
 
 Al inicio de cada sprint, el equipo revisa los objetivos de la semana y establece tareas a cumplir en función de las prioridades del proyecto.
 
