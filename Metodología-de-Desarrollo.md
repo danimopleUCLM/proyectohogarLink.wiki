@@ -7,6 +7,15 @@ El proyecto se organiza en ciclos cortos de una semana o dos (sprints) dependien
 
 Al inicio de cada sprint, el equipo revisa los objetivos de la semana y establece tareas a cumplir en función de las prioridades del proyecto.
 
+## Roles
+Como estamos desarrollando una metodología Scrum, distinguimos los siguientes roles:
+
+* **Product Owner**: es el principal responsable del producto, se encarga de definir las características del producto, fijar las fechas de publicación y sus contenidos, asegurar el retorno de la Inversión (ROI), priorizar las características de acuerdo con el valor del mercado, entre otras.
+
+* **Scrum Master**: representa la gestión del proyecto, es responsable de mantener y asegurar los valores del Scrum y sus prácticas, es un facilitador, asegura que el equipo permanezca funcional y productivo...
+
+* **Equipo de desarrollo**: estos son autogestionados, multifuncionales, no distribuidos y tienen un tamaño óptimo, deben trabajar al tiempo completo
+
 ## Tareas por rol
 **Clientes**: Se da prioridad al desarrollo de funcionalidades relacionadas con el flujo de reservas, selección de viviendas y detalles de reservas.
 
