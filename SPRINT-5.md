@@ -3,8 +3,21 @@ Correcciones necesarias para la fase de lanzamiento de la versión 1.0, y creaci
 
 ## Tareas y análisis
 
-Corregimos todas las cosas que nos faltaban de la documentación de cara a la primera defensa del proyecto, se corrige el README, se hace un control de versiones mejorado, y se crea un plan de gestión de configuración, todo esto quedando reflejado en el wiki. 
-Versiones: 0.4.2 → Commit — Corrección del README.
+Corregimos todas las cosas que nos faltaban de la documentación y creamos la bbdd al completo en sq3lite. Se añaden las tablas correspondientes al diagrama de los apuntes: 
+<img width="1466" height="884" alt="image" src="https://github.com/user-attachments/assets/f70f6668-f5f3-4e31-a5f1-10e5958efe36" />
+Esto da lugar a las tablas: 
+- Usuarios
+- Inmuebles
+- Disponibilidades
+- Reservas 
+- SolicitudesReserva
+- Pagos
+- ListaDeseos
+
+Una vez creadas dichas tablas se procede a la implementación en el back. Se implementan todas las entidades con sus interfaces, los DAOs, y los respectivos métodos. 
+Por último se procede a la realización de pruebas para verificar si las implementaciones funcionan y las tablas están correctamente creadas.
+Se da lugar a las versiones:
+Versiones: 
 Versiones:
 
 
