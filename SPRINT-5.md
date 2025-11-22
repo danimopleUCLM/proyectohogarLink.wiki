@@ -4,7 +4,7 @@ Correcciones necesarias para la fase de lanzamiento de la versión 1.0, y creaci
 ## Tareas y análisis
 
 Corregimos todas las cosas que nos faltaban de la documentación y creamos la bbdd al completo en sq3lite. Se añaden las tablas correspondientes al diagrama de los apuntes: 
-<img width="1466" height="884" alt="image" src="https://github.com/user-attachments/assets/f70f6668-f5f3-4e31-a5f1-10e5958efe36" />
+<img width="1300" height="884" alt="image" src="https://github.com/user-attachments/assets/f70f6668-f5f3-4e31-a5f1-10e5958efe36" />
 Esto da lugar a las tablas: 
 - Usuarios
 - Inmuebles
