@@ -16,6 +16,10 @@ Esto da lugar a las tablas:
 - ListaDeseos
 
 Una vez creadas dichas tablas se procede a la implementación en el back. Se implementan todas las entidades con sus interfaces, los DAOs, y los respectivos métodos. 
+Para la implementación del back vamos a seguir el modelo de capas definido en la imagen adjunta, el cual se divide en 3 capas:
+* Capa de Persistencia: esta capa se va a dedicar a interactuar con la base de datos.
+* Capa de Presentación: esta capa va a estar completada por los controllers, la responsabilidad de esta capa va a ser recibir peticiones web (HTTP) y gestionar la comunicación ejecutando la lógica del negocio, esta capa es la parte mas externa del Backend y se va a comunicar con el Frontend.
+* Capa de dominio: en esta capa vamos a implementar todas nuestras entidades y sus métodos correspondientes, esta capa es la base de todo nuestro Backend.
 Por último se procede a la realización de pruebas para verificar si las implementaciones funcionan y las tablas están correctamente creadas.
 Se da lugar a las versiones:
 Versiones: 
