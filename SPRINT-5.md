@@ -27,4 +27,4 @@ Versiones:
 
 
 ## Fechas del Sprint 
-Este Sprint comenzará el 21 de Noviembre, y tendrá una duración de una semana y media, hasta el 2 de Diciembre.
+Este Sprint comenzará el 21 de Noviembre, y tendrá una duración de una semana y media, hasta el 1 de Diciembre.
