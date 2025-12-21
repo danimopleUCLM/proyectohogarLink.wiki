@@ -23,130 +23,103 @@ Como estamos desarrollando una metodología Scrum, distinguimos los siguientes r
 
 **Administradores**: Se implementan funcionalidades de notificación, registro de reserva y cancelación de la misma, así como la recopilación de datos.
 
-## Control de versiones
-**Versión 0.0.x - Inicialización del proyecto**
+## Control de versiones (Continuación)
 
-**v0.0.0 — Subida del proyecto** (24 Sept)
+**Versión 1.1.x — Estructura de Datos y Persistencia Avanzada**
 
-* Acción: Importación inicial del proyecto desde Eclipse.
-* Detalles: Configuración base del entorno y estructura del repositorio.
-* Impacto: Primer commit funcional.
+**v1.1.0 — Definición del Modelo de Datos y Entidades (24 Nov)**
 
-**v0.0.1 — .gitignore (24 Sept)**
-
-* Acción: Creación del archivo .gitignore.
-* Detalles: Exclusión de archivos del sistema operativo y logs.
-* Impacto: Sin cambios en el código ni funcionalidad.
-
-**v0.0.2 — Plan de desarrollo (README inicial) (24 Sept)**
-
-* Acción: Documentación inicial del proyecto.
-* Detalles: Planificación, estructura y primeros sprints.
-* Impacto: Solo documental.
-
-**Versión 1.1.x — Primera Funcionalidad Web**
-
-**v0.1.0 — WebController + inicio.html (29 Sept)**
-
-* Acción: Creación del primer controlador y vista.
+* Acción: Creación del esquema de base de datos y mapeo de objetos (ORM).
+* Detalles: Implementación de tablas y entidades JPA para el núcleo del negocio.
 > Archivos añadidos:
-1. WebController.java
-1. inicio.html
+1. Entidades: Usuario.java, Inquilino.java, Propietario.java
+1. Entidades de Negocio: Inmueble.java, Disponibilidad.java, Reserva.java, SolicitudReserva.java
+1. Entidades de Soporte: Pago.java, PoliticaCancelacion.java, MetodoPago.java
 
-* Impacto: Primera funcionalidad accesible desde el navegador.
+* Impacto: Base de datos estructurada con relaciones definidas entre usuarios, propiedades y reservas.
 
-**Versión 0.2.x — Formularios y Rutas Dinámicas**
+**v1.1.1 — Capa de Acceso a Datos (DAO) (24 Nov)**
 
-**v0.2.0 — Greeting.java, greeting.html y result.html (29 Sept)**
-
-* Acción: Incorporación de entidad, controladores y vistas para /greeting.
+* Acción: Implementación del patrón DAO y repositorios.
+* Detalles: Abstracción de la capa de datos para gestión limpia de la persistencia.
 > Archivos añadidos:
-1. Greeting.java
-1. greeting.html
-1. result.html
+1. AbstractEntityDAO.java (Genérico)
+1. UserDAO.java, InmuebleDAO.java, DisponibilidadDAO.java
+1. ReservaDAO.java, SolicitudDAO.java, PagoDAO.java
 
-* Impacto: Se añaden formularios y rutas dinámicas con @GetMapping y @PostMapping.
+* Impacto: Separación de responsabilidades; acceso a datos centralizado.
 
-**v0.2.1 — Actualización de README (29 Sept)**
+**Versión 1.2.x — Lógica de Negocio y Controladores**
 
-* Acción: Ampliación de la documentación (timeline de desarrollo).
-* Impacto: Solo documental; sin cambios en el código.
+**v1.2.0 — Controladores y Endpoints (28 Nov)**
 
-**Versión 0.3.x — Integración con MongoDB**
+* Acción: Creación y corrección de controladores.
+* Detalles: Implementación de lógica GET, POST, PUT y DELETE. Corrección de warnings en entidades.
+* Impacto: El backend ya es capaz de procesar peticiones del frontend.
 
-**v0.3.0 — Integración de dependencias MongoDB (1 Oct)**
+**v1.2.1 — Vistas Base e Inicio de Sesión (1 Dec)**
 
-* Acción: Añadida dependencia spring-boot-starter-data-mongodb.
-* Configuración: Parámetros iniciales en application.properties.
-* Impacto: Preparación para MongoDB, sin alterar la ejecución actual.
+* Acción: Desarrollo del frontend principal y sistema de login.
+> Archivos añadidos:
+1. login.html
+1. lista_inmuebles.html
+1. detalle_inmueble.html
+1. panel_propietario.html
 
-**v0.3.1 — Merge con feature/inicio-sesion (1 Oct)**
+* Impacto: Interfaz gráfica funcional conectada con los controladores.
 
-* Acción: Fusión de ramas y pequeños ajustes en vistas y entidad Greeting.
+**v1.2.2 — Integración y Merges (1 Dec)**
+
+* Acción: Fusión de ramas (development, features, hotfix).
+* Detalles: Corrección en la creación de usuarios en el login y gestión manual en abstractDAO.
+* Impacto: Unificación del trabajo del equipo y estabilización de ramas.
+
+**Versión 1.3.x — Funcionalidad Core (Reservas y Gestión)**
+
+**v1.3.0 — Gestión de Reservas y Solicitudes (3 Dec)**
+
+* Acción: Finalización del ciclo de alquiler.
+* Detalles: Funcionalidad completa de solicitar reserva, aceptar/rechazar y gestión de notificaciones.
+* Impacto: El flujo principal de la aplicación (Inquilino -> Reserva -> Propietario) está completo.
+
+**v1.3.1 — Finalización Front y Lista de Deseos (9 Dec)**
+
+* Acción: Pulido visual y funcionalidades extra.
+* Detalles: Implementación final de estilos y corrección de la "Lista de Deseos".
+* Impacto: Experiencia de usuario finalizada (UX/UI).
+
+**Versión 1.4.x — Calidad y Testing**
+
+**v1.4.0 — Tests Unitarios y de Integración (10–14 Dec)**
+
+* Acción: Implementación de suite de pruebas JUnit.
+* Detalles: Tests para Controllers (GestorUsuarios, GestorPagos), DAOs y Entidades con lógica propia.
+* Impacto: Aseguramiento de la calidad y robustez del código.
+
+**v1.4.1 — Informes de Pruebas (Surefire) (15 Dec)**
+
+* Acción: Configuración de Maven Surefire Plugin.
+* Detalles: Generación de sites y reportes automáticos de test.
 > Archivos modificados:
-1. greeting.java
-1. greeting.html
-1. result.html
+1. pom.xml (configuración surefire)
 
-* Impacto: Integración estable; sin romper compatibilidad.
+* Impacto: Documentación técnica de la cobertura de código.
 
-**Versión 0.4.x — CRUD con Usuarios (MongoDB Atlas)**
+**Versión 1.5.x — Estabilización Final**
 
-**v0.4.0 — Formulario User + conexión MongoDB local (2 Oct)**
+**v1.5.0 — Refactorización y Mantenibilidad (18 Dec)**
 
-> Archivos añadidos:
-1. User.java
-1. UserRepository.java
+* Acción: Code Freeze y limpieza.
+* Detalles: Solución de "errores de confiabilidad", problemas de mantenibilidad de alto impacto y hotfixes finales.
+* Impacto: Código optimizado, limpio y seguro.
 
-* Controladores: Nuevas rutas /users en WebController.java.
-* Impacto: CRUD parcial funcional.
-* Descripción: Permite insertar y listar usuarios desde MongoDB local.
+**Versión 2.0.0 — Entrega Final**
 
-**v0.4.1 — Configuración MongoDB Atlas (2 Oct)**
+**v2.0.0 — Puesta en Producción (21 Dec)**
 
-* Acción: Preparación del entorno para conexión con base de datos en la nube.
-* Impacto: No modifica la lógica del programa.
-
-**v0.4.2 — Conexión remota a MongoDB Atlas (2 Oct)**
-
-* Acción: Actualización de application.properties con credenciales de prueba.
-* Impacto: Cambio de entorno de ejecución, sin modificaciones estructurales.
-
-**Versión 0.5.x — Pruebas de Conexión y Migración a SQLite**
-
-**v0.5.0 — Formulario de prueba y conexión MongoDB (2 Oct)**
-
-* Acción: Implementación de un formulario de prueba para conectarse a la base de datos de prueba.
-
-* Cambios principales:
-1. Creación de la entidad User y la interfaz UserRepository.
-1. Actualización de WebController para manejar los formularios Greeting y User.
-1. Nuevo formulario User en greeting.html para insertar y listar usuarios.
-1. Prueba de conexión con MongoDB local (spring.data.mongodb.uri=mongodb://localhost:27017/prueba).
-
-* Impacto: Se verifica la conexión entre Spring Boot y MongoDB, permitiendo almacenar y listar usuarios.
-
-**v0.5.1 — Actualización del README con sprints (14 Oct)**
-
-* Acción: Se amplía el README.md con información de planificación, versiones y tareas por sprint.
-* Impacto: Solo documental; sin cambios en el código.
-
-**v0.6.0 — Configuración y migración a SQLite (22–23 Oct)**
-
-* Acción: Configuración de la base de datos SQLite y adaptación del modelo de datos.
-
-* Cambios realizados:
-1. Creación de GreetingDAO.java (interfaz JpaRepository).
-1. Actualización de Greeting.java y User.java con anotaciones @Entity, @Id, @GeneratedValue.
-1. Verificación de persistencia y funcionamiento con SQLite.
-1. Impacto: Migración completa desde MongoDB a SQLite, manteniendo la funcionalidad de inserción y listado.
-
-**v0.6.1 — Modificación del .gitignore para ignorar bases de datos (23 Oct)**
-
-* Acción: Se actualiza el archivo `.gitignore` para excluir archivos de base de datos del control de versiones.  
-* Detalles: Se añaden reglas específicas para ignorar ficheros `.db`, `.sqlite` y otros relacionados.  
-* Impacto: Mejora del mantenimiento del repositorio, evitando subir archivos locales innecesarios o sensibles.
-
+* Acción: Despliegue de la versión definitiva.
+* Detalles: Empaquetado final y verificación de todas las funcionalidades integradas.
+* Impacto: Proyecto listo para entrega y evaluación.
 
 **Tabla resumen**
 | Versión | Fecha | Descripción breve | Impacto |
@@ -161,10 +134,19 @@ Como estamos desarrollando una metodología Scrum, distinguimos los siguientes r
 | **0.4.2** | 2 Oct | Conexión MongoDB Atlas | Ejecución en la nube |
 | **0.5.0** | 2 Oct | Formulario de prueba + conexión MongoDB | Integración inicial de datos |
 | **0.5.1** | 14 Oct | Actualización README (sprints) | Documentación |
-| **0.6.0** | 22–23 Oct | Migración y configuración SQLite | Cambio de base de datos |
-| **0.6.1** | 23 Oct | Modificación de '.gitignore' para ignorar bases de datos | Mantenimiento del repositorio |
-| **1.0.0** | 26 Oct | Puesta en producción del proyecto | - |
-
+| **0.6.0** | 23 Oct | Migración y configuración SQLite | Cambio de base de datos |
+| **0.6.1** | 23 Oct | Modificación de '.gitignore' | Mantenimiento del repositorio |
+| **1.0.0** | 26 Oct | Puesta en producción (fase 1) | Hito intermedio |
+| **1.1.0** | 24 Nov | Entidades y Tablas BD | Modelo de datos completo |
+| **1.1.1** | 24 Nov | Implementación DAOs | Capa de persistencia |
+| **1.2.0** | 28 Nov | Controllers REST/MVC | Lógica del servidor |
+| **1.2.1** | 1 Dec | Vistas HTML + Login | Integración Front-Back |
+| **1.3.0** | 3 Dec | Reservas y Solicitudes | Funcionalidad Core completa |
+| **1.3.1** | 9 Dec | UI Final + Lista Deseos | Finalización Frontend |
+| **1.4.0** | 14 Dec | Tests JUnit y Cobertura | QA y Testing |
+| **1.4.1** | 15 Dec | Informes Surefire | Documentación de pruebas |
+| **1.5.0** | 18 Dec | Refactorización y Hotfixes | Código limpio |
+| **2.0.0** | 21 Dec | **Puesta en producción final** | **Entrega del proyecto** |
 ## Pruebas y validación
 
 Cada semana se realizan pruebas de las nuevas funcionalidades para detectar y corregir errores.
