@@ -163,6 +163,7 @@ Como estamos desarrollando una metodología Scrum, distinguimos los siguientes r
 | **0.5.1** | 14 Oct | Actualización README (sprints) | Documentación |
 | **0.6.0** | 22–23 Oct | Migración y configuración SQLite | Cambio de base de datos |
 | **0.6.1** | 23 Oct | Modificación de '.gitignore' para ignorar bases de datos | Mantenimiento del repositorio |
+| **1.0.0** | 26 Oct | Puesta en producción del proyecto | - |
 
 ## Pruebas y validación
 
