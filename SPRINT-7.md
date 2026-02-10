@@ -1,0 +1,20 @@
+## Objetivos y planificación del Sprint
+En este Sprint vamos a proceder a corregir todas las funcionalidades del front que no van en nuestro software, y procederemos a documentar su corrección. Lo que se pretende es tener desplegada la aplicación de forma que cumpla con todo lo requerido para este proyecto. Además, se crearán diagramas de casos de uso, que se añadirán en el apartado correspondiente del wiki.
+
+La división del trabajo y tareas será: Dani y Enrique -> arreglo de las funcionalidades de front y back. Álvaro y Carlos -> análisis y creación de diagramas de casos de uso.
+
+## Tareas y análisis
+
+Las funcionalidades a corregir serán las siguientes:
+- Reservas en el inquilino.
+- Reservas en el propietario.
+- Dar de alta un piso/propiedad.
+- Publicar disponibilidad de una vivienda.
+- Añadir una propiedad disponible para alquilar por parte del propietario. 
+
+Los diagramas de casos de uso que se van a implementar son los siguientes:
+- 
+
+
+## Duración del Sprint
+Dado que para la corrección del proyecto disponemos de mucho tiempo hasta julio, este sprint tendrá una duración de 3 semanas (10 de febrero al 3 de marzo). 
