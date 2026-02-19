@@ -11,9 +11,7 @@ Las funcionalidades a corregir serán las siguientes:
 - Dar de alta un piso/propiedad.
 - Publicar disponibilidad de una vivienda.
 - Añadir una propiedad disponible para alquilar por parte del propietario. 
-
-Los diagramas de casos de uso que se van a implementar son los siguientes:
-- 
+- Análisis de diagramas (casos de uso, secuencia y clases) a implementar. 
 
 
 ## Duración del Sprint
