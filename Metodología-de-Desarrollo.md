@@ -25,6 +25,8 @@ Como estamos desarrollando una metodología Scrum, distinguimos los siguientes r
 
 ## Control de versiones
 
+## Control de versiones
+
 **Versión 0.0.x - Inicialización del proyecto**
 
 **v0.0.0 — Subida del proyecto (24 Sept)**
@@ -240,13 +242,40 @@ Como estamos desarrollando una metodología Scrum, distinguimos los siguientes r
 * Detalles: Solución de "errores de confiabilidad", problemas de mantenibilidad de alto impacto y hotfixes finales.
 * Impacto: Código optimizado, limpio y seguro.
 
-**Versión 2.0.0 — Entrega Final**
+**Versión 2.0.0 — Primera Entrega Final**
 
 **v2.0.0 — Puesta en Producción (21 Dec)**
 
-* Acción: Despliegue de la versión definitiva del Proyecto Hogar.
-* Detalles: Empaquetado final y verificación de todas las funcionalidades integradas.
-* Impacto: Proyecto listo para entrega y evaluación.
+* Acción: Despliegue de la versión inicial entregada.
+* Detalles: Empaquetado y verificación de funcionalidades integradas.
+* Impacto: Proyecto sometido a evaluación (primera convocatoria).
+
+---
+
+**Versión 2.1.x — Correcciones post-entrega y Altas de Inmuebles**
+
+**v2.1.0 — Alta de propiedades y disponibilidades (10–11 Feb)**
+
+* Acción: Implementación y corrección del flujo para registrar nuevos inmuebles.
+* Detalles: Creación de la vista para dar de alta pisos, corrección en la publicación de disponibilidades y resolución de conflictos asociados en la base de datos.
+> Archivos añadidos:
+1. form_inmueble.html
+
+* Impacto: Los propietarios ahora pueden publicar nuevas propiedades y establecer su disponibilidad correctamente en el sistema.
+
+**v2.1.1 — Correcciones en reservas, pagos y validaciones (10–12 Feb)**
+
+* Acción: Corrección de bugs críticos y mejora de validaciones lógicas.
+* Detalles: Se ha corregido la persistencia de las reservas y solucionado errores de integridad en el flujo de pagos. Además, se ha añadido un mensaje de error preventivo cuando un propietario intenta alquilar su propia disponibilidad.
+* Impacto: Mayor robustez en el núcleo de la aplicación, evitando estados inconsistentes en la base de datos y mejorando el control de errores.
+
+**Versión 2.2.x — Mejoras de Búsqueda y UX**
+
+**v2.2.0 — Mejoras en el buscador y detalle de direcciones (2 Mar)**
+
+* Acción: Optimización de los filtros de búsqueda y presentación de datos.
+* Detalles: El buscador ahora permite filtrar por fechas específicas y número de viajeros. También se ha mejorado el desglose de las direcciones de los inmuebles para mayor claridad.
+* Impacto: Mejora significativa en la experiencia del usuario (inquilino), permitiendo encontrar alojamiento de forma más rápida y precisa.
 
 ---
 
@@ -276,7 +305,10 @@ Como estamos desarrollando una metodología Scrum, distinguimos los siguientes r
 | **1.4.0** | 14 Dec | Tests JUnit y Cobertura | QA y Testing |
 | **1.4.1** | 15 Dec | Informes Surefire | Documentación de pruebas |
 | **1.5.0** | 18 Dec | Refactorización y Hotfixes | Código limpio |
-| **2.0.0** | 21 Dec | **Puesta en producción final** | **Entrega del proyecto** |
+| **2.0.0** | 21 Dec | Puesta en producción (1ª Entrega) | Entrega del proyecto |
+| **2.1.0** | 11 Feb | Alta de inmuebles y disponibilidades | Funcionalidad Propietarios |
+| **2.1.1** | 12 Feb | Fix persistencia, pagos y validación | Resolución de Bugs Core |
+| **2.2.0** | 2 Mar | Mejora en buscador y direcciones | Optimización UX/Búsqueda |
 ## Pruebas y validación
 
 Cada semana se realizan pruebas de las nuevas funcionalidades para detectar y corregir errores.
