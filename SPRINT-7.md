@@ -12,7 +12,9 @@ Las funcionalidades a corregir serán las siguientes:
 - Publicar disponibilidad de una vivienda.
 - Añadir una propiedad disponible para alquilar por parte del propietario. 
 - Análisis de diagramas (casos de uso, secuencia y clases) a implementar. 
-
+- Modificar campos de dirección en registro de inquilino
+- Modificar campos de dirección en registro de propietario
+- Modificar campos de dirección en el buscador
 
 ## Duración del Sprint
 Dado que para la corrección del proyecto disponemos de mucho tiempo hasta julio, este sprint tendrá una duración de 3 semanas (10 de febrero al 3 de marzo). 
