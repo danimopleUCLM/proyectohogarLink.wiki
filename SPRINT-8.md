@@ -1,47 +1,50 @@
- Objetivo del Sprint
-El objetivo principal de este sprint es abstraer la lógica de negocio y la estructura de datos que hemos implementado en el código fuente para plasmarla en modelos visuales estandarizados (UML). Esta documentación técnica servirá para comprender el comportamiento dinámico de la aplicación y la estructura estática de nuestra base de datos, facilitando la mantenibilidad y escalabilidad del proyecto.
+<head></head><h1 data-pm-slice="0 0 []" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"> Sprint 8: Diseño de Arquitectura y Documentación UML (HogarLink)</h1><blockquote style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"><p>[!NOTE]<span class="Apple-converted-space"> </span><strong>Objetivo Principal</strong><span class="Apple-converted-space"> </span>El objetivo central de este sprint es abstrair la lógica de negocio y la estructura de datos implementada en el código fuente, para plasmarla en modelos visuales estandarizados (UML). Esta documentación técnica servirá para comprender el comportamiento dinámico de la aplicación y la estructura estática de la base de datos, facilitando el mantenimiento y la escalabilidad del proyecto.</p></blockquote><h2 style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"> Estado de Progreso de las Tareas</h2><ul style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"><li><p>[ ] Diseñar Diagramas de Casos de Uso (Módulo Core y Reservas).</p></li><li><p>[ ] Construir el Diagrama de Clases del dominio (<code>entity</code>).</p></li><li><p>[ ] Elaborar Diagramas de Secuencia para los flujos críticos.</p></li><li><p>[ ] Integrar los diagramas exportados en la Wiki.</p></li></ul><h2 style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"> Entregables y Documentación</h2><h3 style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">1.  Diagramas de Casos de Uso (Comportamiento del Sistema)</h3><p style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">Estos diagramas ilustran las funcionalidades de la plataforma desde la perspectiva de los diferentes actores involucrados.</p><ul style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"><li><p><strong>Actores identificados:</strong><span class="Apple-converted-space"> </span>Visitante (Anónimo),<span class="Apple-converted-space"> </span><code>Usuario</code><span class="Apple-converted-space"> </span>(Genérico),<span class="Apple-converted-space"> </span><code>Inquilino</code><span class="Apple-converted-space"> </span>(Huésped) y<span class="Apple-converted-space"> </span><code>Propietario</code><span class="Apple-converted-space"> </span>(Anfitrión).</p></li><li><p><strong>Módulos documentados:</strong></p><ul><li><p><strong>Core y Usuarios:</strong><span class="Apple-converted-space"> </span>Registro, autenticación (login/logout), gestión de favoritos (<em>Wishlist</em>) y búsqueda de<span class="Apple-converted-space"> </span><code>Inmueble</code>.</p></li><li><p><strong>Reservas y Gestión:</strong><span class="Apple-converted-space"> </span>Flujo de<span class="Apple-converted-space"> </span><code>SolicitudReserva</code>, integración con la pasarela de<span class="Apple-converted-space"> </span><code>Pago</code><span class="Apple-converted-space"> </span>interna, y la gestión de aprobación por parte del propietario.</p></li></ul></li></ul><p style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">&lt;details&gt; &lt;summary&gt; Ver código PlantUML (Módulo General)&lt;/summary&gt;</p><pre style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"><code>@startuml
+left to right direction
+skinparam packageStyle rectangle
 
- Entregables y Tareas
-Durante este sprint, el equipo se centrará en la elaboración de tres tipos de diagramas fundamentales:
+actor "Visitante" as v
+actor "Usuario Registrado" as u
+actor "Inquilino" as i
+actor "Propietario" as p
 
-1. Diagramas de Casos de Uso (Comportamiento del Sistema)
-Ilustran las funcionalidades de la plataforma desde la perspectiva de los diferentes actores involucrados.
+v &lt;|-- u
+u &lt;|-- i
+u &lt;|-- p
 
-Actores identificados: Visitante (Anónimo), Usuario (Genérico), Inquilino (Huésped) y Propietario (Anfitrión).
+package "App HogarLink - Core &amp; Usuarios" {
+  usecase "Registrarse en plataforma" as UC_Reg
+  usecase "Iniciar Sesión" as UC_Login
+  usecase "Cerrar Sesión" as UC_Logout
+  usecase "Buscar inmuebles" as UC_Buscar
+  usecase "Ver detalle inmueble" as UC_Detalle
+  usecase "Añadir a lista de deseos" as UC_AddWish
+  usecase "Ver lista de deseos" as UC_ViewWish
+  usecase "Publicar nuevo inmueble" as UC_Pub
+  usecase "Ver mis inmuebles" as UC_MisInm
+  usecase "Añadir disponibilidad" as UC_Disp
+}
 
-Diagramas a incluir:
+v --&gt; UC_Reg
+v --&gt; UC_Buscar
+v --&gt; UC_Detalle
+u --&gt; UC_Login
+u --&gt; UC_Logout
+u --&gt; UC_AddWish
+u --&gt; UC_ViewWish
+p --&gt; UC_Pub
+p --&gt; UC_MisInm
+p --&gt; UC_Disp
 
-Módulo Core y Usuarios: Registro, autenticación (login/logout), gestión de favoritos (Wishlist) y búsqueda de inmuebles.
+UC_AddWish .&gt; UC_Login : &lt;&lt;include&gt;&gt;
+UC_ViewWish .&gt; UC_Login : &lt;&lt;include&gt;&gt;
+UC_Pub .&gt; UC_Login : &lt;&lt;include&gt;&gt;
+UC_Disp .&gt; UC_Login : &lt;&lt;include&gt;&gt;
+UC_AddWish .&gt; UC_Detalle : &lt;&lt;extend&gt;&gt;
+@enduml
+</code></pre><p style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">&lt;/details&gt;</p><h3 style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">2.  Diagrama de Clases (Estructura Estática)</h3><p style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">Representa la estructura de nuestro paquete<span class="Apple-converted-space"> </span><code>entity</code><span class="Apple-converted-space"> </span>y cómo se relacionan los datos a nivel de base de datos (JPA/Hibernate).</p><ul style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"><li><p><strong>Entidades Principales:</strong><span class="Apple-converted-space"> </span><code>Inmueble</code>,<span class="Apple-converted-space"> </span><code>Reserva</code>,<span class="Apple-converted-space"> </span><code>Pago</code>,<span class="Apple-converted-space"> </span><code>Disponibilidad</code>,<span class="Apple-converted-space"> </span><code>SolicitudReserva</code>,<span class="Apple-converted-space"> </span><code>ListaDeseos</code>.</p></li><li><p><strong>Herencia:</strong><span class="Apple-converted-space"> </span><code>Usuario</code><span class="Apple-converted-space"> </span>como clase padre de<span class="Apple-converted-space"> </span><code>Inquilino</code><span class="Apple-converted-space"> </span>y<span class="Apple-converted-space"> </span><code>Propietario</code>.</p></li><li><p><strong>Relaciones:</strong><span class="Apple-converted-space"> </span>Cardinalidades (1:N, N:M) y dependencias de composición.</p></li></ul><blockquote style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"><p>[!TIP]<span class="Apple-converted-space"> </span><strong>Nota de Implementación:</strong><span class="Apple-converted-space"> </span>El diagrama se centra en los atributos vitales y métodos de negocio, omitiendo<span class="Apple-converted-space"> </span><em>getters</em><span class="Apple-converted-space"> </span>y<span class="Apple-converted-space"> </span><em>setters</em><span class="Apple-converted-space"> </span>estándar para mantener la legibilidad.</p></blockquote><h3 style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">3.  Diagramas de Secuencia (Comportamiento Dinámico)</h3><p style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">Muestran la comunicación paso a paso entre los diferentes componentes de nuestra arquitectura MVC (Actor ➡️ Vista ➡️ Controlador ➡️ DAO ➡️ BD) durante las acciones críticas.</p><p style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"><strong>Flujos Documentados:</strong></p><ol style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"><li><p><strong>Realizar una Reserva:</strong><span class="Apple-converted-space"> </span>Desde que el<span class="Apple-converted-space"> </span><code>Inquilino</code><span class="Apple-converted-space"> </span>selecciona las fechas en<span class="Apple-converted-space"> </span><code>GestorReservas</code><span class="Apple-converted-space"> </span>hasta que se genera la<span class="Apple-converted-space"> </span><code>SolicitudReserva</code><span class="Apple-converted-space"> </span>y se procesa el<span class="Apple-converted-space"> </span><code>Pago</code><span class="Apple-converted-space"> </span>interno.</p></li><li><p><strong>Publicar un Inmueble:</strong><span class="Apple-converted-space"> </span>Flujo del<span class="Apple-converted-space"> </span><code>Propietario</code><span class="Apple-converted-space"> </span>interactuando con el<span class="Apple-converted-space"> </span><code>GestorInmuebles</code><span class="Apple-converted-space"> </span>para registrar un alojamiento, incluyendo la gestión de la imagen en Base64.</p></li><li><p><strong>Gestionar Solicitud:</strong><span class="Apple-converted-space"> </span>Lógica del<span class="Apple-converted-space"> </span><code>Propietario</code><span class="Apple-converted-space"> </span>(Aceptar/Rechazar) y la simulación del reembolso a través del<span class="Apple-converted-space"> </span><code>GestorPagos</code>.</p></li></ol><h2 style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"> Stack de Modelado</h2>
+Herramienta | Uso
+-- | --
+UML | Lenguaje de Modelado Unificado (Estándar visual).
+PlantUML | Generación de diagramas As-Code incorporados en esta Wiki.
+Spring Boot MVC | Arquitectura reflejada en los Diagramas de Secuencia.
 
-Módulo de Reservas y Gestión: Flujo de solicitud de reserva, integración con la pasarela de pagos interna, y la gestión de solicitudes (aceptar/rechazar) por parte del propietario.
-
-2. Diagrama de Clases (Estructura Estática y Modelo de Dominio)
-Representa la estructura de nuestra carpeta entity y cómo se relacionan los datos en la aplicación.
-
-Elementos clave a documentar:
-
-Entidades principales (Inmueble, Reserva, Pago, Disponibilidad, SolicitudReserva).
-
-Herencia de usuarios (Usuario padre de Inquilino y Propietario).
-
-Relaciones de cardinalidad (1:N, N:M) y dependencias entre las clases.
-
-Atributos principales y métodos de negocio relevantes.
-
-3. Diagramas de Secuencia (Comportamiento Dinámico)
-Muestran el paso a paso y la comunicación entre los diferentes componentes del patrón MVC (Actor -> Vista -> Controlador -> DAO -> Base de Datos) durante la ejecución de acciones críticas.
-
-Flujos a documentar:
-
-Realizar una Reserva: Desde que el Inquilino selecciona las fechas hasta que se genera la solicitud y se procesa el pago interno.
-
-Publicar un Inmueble: Flujo del Propietario interactuando con el sistema para dar de alta un alojamiento, incluyendo la gestión de imágenes.
-
-Aceptar/Rechazar Solicitud: Lógica de validación del Propietario y la simulación del reembolso en caso de rechazo.
-
- Herramientas Utilizadas
-Lenguaje de modelado: UML (Unified Modeling Language).
-
-Software de diagramación: PlantUML.
-
-Integración: Los diagramas se exportarán en formato imagen y se mantendrá el código fuente de los mismos adjunto en esta Wiki para futuras modificaciones.
