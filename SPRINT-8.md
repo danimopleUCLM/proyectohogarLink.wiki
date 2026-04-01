@@ -35,6 +35,7 @@ Representa la estructura de nuestro paquete `entity` y cómo se relacionan los d
 * **Entidades Principales:** `Inmueble`, `Reserva`, `Pago`, `Disponibilidad`, `SolicitudReserva`, `ListaDeseos`.
 * **Herencia:** `Usuario` como clase padre de `Inquilino` y `Propietario`.
 * **Relaciones:** Cardinalidades (1:N, N:M) y dependencias de composición.
+<img width="636" height="785" alt="image" src="https://github.com/user-attachments/assets/176ed2c7-39c0-4279-8feb-24bb5cab7ba0" />
 
 > [!TIP]
 > **Nota de Implementación:** El diagrama se centra en los atributos vitales y métodos de negocio, omitiendo *getters* y *setters* estándar para mantener la legibilidad.
