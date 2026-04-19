@@ -52,11 +52,11 @@ Muestran la comunicación paso a paso entre los diferentes componentes de nuestr
 
 #### Diagramas:
 
-<img width="1024" height="912" alt="image" src="https://github.com/user-attachments/assets/206c325d-65ce-4ddb-ac37-ca6a6e8066e2" />
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/36f60c67-41cb-4983-9669-def1ea867a94" />
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/ec276c8c-dfab-496b-8c62-2d9966892a3b" />
-<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/a5a14d48-bde4-43e7-b5b4-4e486cb65a0c" />
-<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/00d170c8-cc93-4bb1-8962-4d4351bca996" />
+<img width="1600" height="1426" alt="image" src="https://github.com/user-attachments/assets/1208a116-9526-4965-a8ed-fe967efe1b16" />
+<img width="1600" height="1305" alt="image" src="https://github.com/user-attachments/assets/c9498457-846f-4051-a155-f2408f748067" />
+<img width="1600" height="964" alt="image" src="https://github.com/user-attachments/assets/b2edb2ef-5118-4869-b1e3-5aeb08460945" />
+<img width="1600" height="1416" alt="image" src="https://github.com/user-attachments/assets/22d80afc-66c9-4f39-bb3e-3d346e1cd71d" />
+<img width="1600" height="992" alt="image" src="https://github.com/user-attachments/assets/3f177f7e-f9e8-42d3-ade3-c12fabf21776" />
 
 ## Stack de Modelado
 
