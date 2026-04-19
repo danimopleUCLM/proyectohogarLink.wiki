@@ -51,12 +51,11 @@ Muestran la comunicación paso a paso entre los diferentes componentes de nuestr
 3.  **Gestionar Solicitud:** Lógica del `Propietario` (Aceptar/Rechazar) y la simulación del reembolso a través del `GestorPagos`.
 
 #### Diagramas:
-
-<img width="1600" height="1426" alt="image" src="https://github.com/user-attachments/assets/1208a116-9526-4965-a8ed-fe967efe1b16" />
-<img width="1600" height="1305" alt="image" src="https://github.com/user-attachments/assets/c9498457-846f-4051-a155-f2408f748067" />
-<img width="1600" height="964" alt="image" src="https://github.com/user-attachments/assets/b2edb2ef-5118-4869-b1e3-5aeb08460945" />
-<img width="1600" height="1416" alt="image" src="https://github.com/user-attachments/assets/22d80afc-66c9-4f39-bb3e-3d346e1cd71d" />
-<img width="1600" height="992" alt="image" src="https://github.com/user-attachments/assets/3f177f7e-f9e8-42d3-ade3-c12fabf21776" />
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/1208a116-9526-4965-a8ed-fe967efe1b16" />
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/c9498457-846f-4051-a155-f2408f748067" />
+<img width="1600" height="800" alt="image" src="https://github.com/user-attachments/assets/b2edb2ef-5118-4869-b1e3-5aeb08460945" />
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/22d80afc-66c9-4f39-bb3e-3d346e1cd71d" />
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/3f177f7e-f9e8-42d3-ade3-c12fabf21776" />
 
 ## Stack de Modelado
 
