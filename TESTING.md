@@ -14,8 +14,8 @@
     <li><strong>Objetivo:</strong> Aislar cada componente del sistema para verificar que funcione correctamente de forma individual, sin depender de sistemas externos o bases de datos reales.</li>
     <li><strong>Áreas cubiertas:</strong>
         <ul>
-            <li><strong>Controllers:</strong> Verificación de la lógica de recepción de peticiones y orquestación de servicios (ej. GestorPagos).</li>
-            <li><strong>DAO (Data Access Object):</strong> Validación de la lógica de persistencia e interacción con la base de datos (simulada) para entidades como Reserva o Disponibilidad.</li>
+            <li><strong>Controllers:</strong> Verificación de la lógica de reservas (ej. GestorReservas).</li>
+            <li><strong>DAO (Data Access Object):</strong> Validación de la lógica de persistencia e interacción con la base de datos (simulada) para entidades como Reserva.</li>
             <li><strong>Entities:</strong> Pruebas sobre entidades que encapsulan lógica de negocio compleja o métodos propios más allá de los simples getters y setters.</li>
         </ul>
     </li>
@@ -26,16 +26,27 @@
 <h3>Definir Valores de Prueba (Test Data)</h3>
 <p>Para garantizar la validez de los tests, hemos seleccionado valores representativos utilizando técnicas de ingeniería del software:</p>
 <ul>
-    <li><strong>Partición de Equivalencia:</strong> Selección de datos válidos (flujo normal) y datos inválidos (flujo de error) para verificar que el sistema acepta lo correcto y rechaza lo incorrecto.</li>
-    <li><strong>Análisis de Valores Límite:</strong> En casos numéricos o de rangos, se han definido valores en los extremos de los límites permitidos para detectar errores <em>off-by-one</em>.</li>
+<img width="630" height="688" alt="image" src="https://github.com/user-attachments/assets/34b6bb50-676e-40dc-9f5b-f6f3a902246d" />
+<img width="629" height="205" alt="image" src="https://github.com/user-attachments/assets/801bbfa2-c83e-46f5-801c-87ad965f5be0" />
+
 </ul>
 
-<h3>Cobertura de Combinación</h3>
-<p>Se han diseñado casos de prueba (Test Cases) exhaustivos para cumplir con un nivel adecuado de cobertura de combinación de valores, probando todas las variaciones posibles:</p>
+<h3>Casos de prueba para realizarReserva</h3>
+<p>Se ha usado el criterio Each-use, que se asegura de que cada valor posible de un parámetro sea utilizado al menos una vez en las pruebas:</p>
 <ul>
-    <li>Caso de éxito estándar.</li>
-    <li>Casos de error controlado (excepciones esperadas).</li>
-    <li>Casos con valores nulos o vacíos.</li>
+   
+<img width="755" height="667" alt="image" src="https://github.com/user-attachments/assets/b752ed6a-5027-4480-8ffc-b7fbdefb2181" />
+<img width="754" height="346" alt="image" src="https://github.com/user-attachments/assets/80130123-1e02-48c9-9cd5-85266ff7710b" />
+
+
+</ul>
+
+<h3> Casos de prueba para gestionarSolicitud </h3>
+<p> Se ha usado el criterio Each-use, que se asegura de que cada valor posible de un parámetro sea utilizado al menos una vez en las pruebas: </p>
+<ul>
+   
+<img width="393" height="151" alt="Captura de pantalla 2026-06-02 a las 14 29 40" src="https://github.com/user-attachments/assets/cb1eaf16-2adf-47e5-9579-b336a92b1bca" />
+
 </ul>
 
 <h3>Implementación Técnica</h3>
@@ -66,107 +77,19 @@
 <p>Este documento certifica el estado de las pruebas automatizadas tras completar el Roadmap de calidad.</p>
 
 <h2>Resumen Ejecutivo</h2>
-<table>
-  <thead>
-    <tr>
-      <th>Módulo</th>
-      <th>Tipo de Test</th>
-      <th>Cobertura Funcional</th>
-      <th>Estado</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Dominio (Entities)</td>
-      <td>Unitario</td>
-      <td>Lógica de negocio (precios, validaciones)</td>
-      <td>✅</td>
-    </tr>
-    <tr>
-      <td>Persistencia (DAO)</td>
-      <td>Integración</td>
-      <td>CRUD completo y manejo de excepciones</td>
-      <td>✅</td>
-    </tr>
-    <tr>
-      <td>Controladores</td>
-      <td>Integración (Mock)</td>
-      <td>Flujos Web: Reservas, Usuarios, Pagos</td>
-      <td>✅</td>
-    </tr>
-  </tbody>
-</table>
+
 
 <h2>🔍 Detalle de Pruebas Realizadas</h2>
 
 <h3>1 Capa de Dominio (Unit Testing)</h3>
-<p>Validación de la lógica pura de las entidades.</p>
-<ul>
-    <li><strong><code>ListaDeseos</code></strong>: Gestión de colecciones (añadir/eliminar) sin duplicados.</li>
-    <li><strong><code>ListaDeseosId</code></strong>: Integridad de clave primaria compuesta (<code>equals</code> y <code>hashCode</code>).</li>
-    <li><strong><code>Reserva</code></strong>:
-        <ul>
-            <li>Cálculo automático del precio total (<code>días * precioNoche</code>).</li>
-            <li>Validación de coherencia de fechas (<code>fin > inicio</code>).</li>
-        </ul>
-    </li>
-</ul>
 
 <h3>2 Capa de Persistencia (Integration Testing)</h3>
 <p>Pruebas contra base de datos en memoria (H2) o simulada, verificando integridad referencial y transacciones.</p>
-<ul>
-    <li><strong><code>ListaDeseosDAO</code></strong>: Ciclo de vida completo (Guardar -> Leer -> Actualizar -> Borrar).</li>
-    <li><strong><code>ReservaDAO</code></strong>: Persistencia de grafos complejos (<code>Reserva</code> con <code>Inquilino</code> e <code>Inmueble</code> asociados).</li>
-    <li><strong><code>InmuebleDAO</code></strong>:
-        <ul>
-            <li><strong>Cobertura de Excepciones:</strong> Verificación de comportamiento ante búsquedas de IDs inexistentes (retorno <code>null</code> controlado).</li>
-        </ul>
-    </li>
-</ul>
 
 <h3>3 Capa de Controladores (Controller Testing)</h3>
 <p>Simulación de peticiones HTTP y sesión de usuario mediante Mockito.</p>
-<ul>
-    <li><strong><code>GestorReservas</code></strong>:
-        <ul>
-            <li>Redirección de seguridad (sin login).</li>
-            <li>Flujo de <strong>Reserva Inmediata</strong> (Estado: <code>ACEPTADA</code>).</li>
-            <li>Flujo de <strong>Solicitud Pendiente</strong> (Estado: <code>PENDIENTE</code>).</li>
-        </ul>
-    </li>
-    <li><strong><code>GestorUsuarios</code></strong>:
-        <ul>
-            <li><strong>Login Exitoso:</strong> Inyección de usuario en sesión y redirección a home.</li>
-            <li><strong>Login Fallido:</strong> Gestión de errores y retorno a vista de login.</li>
-        </ul>
-    </li>
-    <li><strong><code>GestorPagos</code></strong>:
-        <ul>
-            <li>Procesamiento de pagos internos.</li>
-            <li>Generación y persistencia de referencias de pago (UUID).</li>
-        </ul>
-    </li>
-</ul>
 
 <h2>Métricas y Resultados</h2>
-<p>Todas las pruebas se ejecutan exitosamente mediante el ciclo de construcción de Maven (<code>mvn test</code>).</p>
-
-<blockquote>
-    <p><strong>Estado del Build:</strong> <code>BUILD SUCCESS</code> <strong>Tests Ejecutados:</strong> 32+ <strong>Fallos:</strong> 0</p>
-</blockquote>
-
-<img width="1146" height="356" alt="Resultado Tests Maven" src="https://github.com/user-attachments/assets/bbc34fe6-c2b0-4a85-a98d-64a8fab3ac14" />
 
 <h2>Generación de sites</h2>
 <p>Hemos generado los sites a través de SureFire con el comando <code>mvn clean test site</code>. A continuación vamos a adjuntar alguno de los muchos sites generados, como pueden ser:</p>
-
-<ul>
-    <li>
-        <strong>SureFire Report</strong><br>
-        <img width="1847" height="796" alt="SureFire Report" src="https://github.com/user-attachments/assets/7f5deb4c-97ed-42b9-9e97-0f5556c061ab" />
-    </li>
-    <li>
-        <strong>Project team</strong><br>
-        <img width="1857" height="706" alt="Project Team" src="https://github.com/user-attachments/assets/0f0d4ff5-96db-45bc-b97d-9bd4b76ae1a8" />
-    </li>
-</ul>
