@@ -1,5 +1,3 @@
-# Memoria de Calidad: Proyecto HogarLink
-
 ## Metodología utilizada 
 Para asegurar la calidad del software, hemos implementado un ciclo de vida basado en **TDD (Test-Driven Development)** y **Análisis Estático**. El flujo de trabajo ha consistido en:
 - **Desarrollo:** Uso de Java 21/23 y Spring Boot 3.5.6.
