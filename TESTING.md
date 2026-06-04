@@ -74,8 +74,6 @@
 
 # Estado Final del Testing - Proyecto HogarLink
 
-![Cabecera del estado de testing](docs/img/image_edf9c0.png)
-
 Este documento certifica el estado de las pruebas automatizadas tras completar el Roadmap de calidad del proyecto HogarLink.
 
 ## Resumen Ejecutivo
