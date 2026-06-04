@@ -31,4 +31,4 @@ El proyecto HogarLink ha pasado por un proceso de estabilización crítica. Part
 
 ---
 *Estado final del proyecto verificado mediante ejecución exitosa de suite de tests:*
-![Build Success final](docs/img/image_ee7d21.png)
+<img width="797" height="131" alt="image" src="https://github.com/user-attachments/assets/9fc98866-62fe-4c4b-b2cc-96eb367f98e2" />
