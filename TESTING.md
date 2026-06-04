@@ -59,7 +59,6 @@
 <ul>
     <li><strong>Nivel de Sentencia:</strong> Verificamos qué porcentaje de líneas de código fuente son ejecutadas durante los tests.</li>
     <li><strong>Maven Surefire Plugin:</strong> Para la ejecución automatizada de los tests durante el ciclo de construcción y generación de reportes.</li>
-    <li><strong>Sonar (SonarQube/SonarLint):</strong> Utilizado para análisis estático profundo, detección de Code Smells y deuda técnica.</li>
 </ul>
 
 <h2>4. ¿Por qué TDD (Test Driven Development)?</h2>
@@ -81,15 +80,5 @@
 
 <h2>🔍 Detalle de Pruebas Realizadas</h2>
 
-<h3>1 Capa de Dominio (Unit Testing)</h3>
 
-<h3>2 Capa de Persistencia (Integration Testing)</h3>
-<p>Pruebas contra base de datos en memoria (H2) o simulada, verificando integridad referencial y transacciones.</p>
 
-<h3>3 Capa de Controladores (Controller Testing)</h3>
-<p>Simulación de peticiones HTTP y sesión de usuario mediante Mockito.</p>
-
-<h2>Métricas y Resultados</h2>
-
-<h2>Generación de sites</h2>
-<p>Hemos generado los sites a través de SureFire con el comando <code>mvn clean test site</code>. A continuación vamos a adjuntar alguno de los muchos sites generados, como pueden ser:</p>
