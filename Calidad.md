@@ -18,18 +18,15 @@ El proyecto HogarLink ha pasado por un proceso de estabilización crítica. Part
 
 ### Errores de intencionalidad
 - **Descripción:** Fallos reportados por Mockito durante la ejecución de `GestorBusquedasTest`. El error `Wanted but not invoked: model.addAttribute("destinoBuscado", "Madrid")` indicaba que el controlador no estaba inyectando correctamente los atributos de búsqueda al modelo antes de renderizar la vista.
-![Error Mockito Wanted but not invoked](docs/img/image_ee8848.png)
+<img width="886" height="377" alt="image" src="https://github.com/user-attachments/assets/e0768414-fa62-4524-b233-18740de33c9a" />
 - **Acción:** Refactorización del controlador `GestorBusquedas.java`. Se añadieron las instrucciones `model.addAttribute(...)` necesarias para satisfacer las expectativas del contrato definido en el test, garantizando la correcta comunicación entre la capa de control y la vista.
 
 ### Errores de adaptabilidad
 - **Descripción:** Incompatibilidad de versiones durante la instrumentación de código con JaCoCo. El error `Unsupported class file major version 67` aparecía debido a que el compilador utilizaba Java 23, mientras que el plugin de JaCoCo requería una versión superior para interpretar el bytecode.
-![Error de instrumentación Java/JaCoCo](docs/img/image_eee9bd.png)
 - **Acción:** Actualización de la versión del plugin `jacoco-maven-plugin` a la 0.8.13 en el `pom.xml`, asegurando la compatibilidad completa con el entorno de ejecución moderno.
 
 ### Errores de responsabilidad
 - **Descripción:** Errores humanos en la ejecución de comandos Git (ej. `ccmmit` en lugar de `commit`, `crigin` en lugar de `origin`) y mala gestión de sincronización que provocó conflictos de fusión (`behind by 15 commits`).
-![Error sintáctico en Git](docs/img/image_eeff8a.png)
-![Error de push en Git](docs/img/image_eefbcf.png)
 - **Acción:** Implementación de un protocolo de "pre-push". Se utilizó `git reflog` para recuperar commits perdidos mediante `git cherry-pick`, y se estandarizó la resolución de conflictos manual para asegurar que los cambios locales y remotos se integraran sin pérdida de lógica.
 
 ---
