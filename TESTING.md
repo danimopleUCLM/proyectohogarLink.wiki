@@ -97,7 +97,7 @@ La lógica de los controladores se ha testeado simulando el ciclo de vida de una
 
 ### 3. Pruebas de Integración y Calidad
 - **Ejecución con Maven Surefire:** La suite completa se ejecuta automáticamente en el ciclo de vida `test` de Maven, asegurando que cada `build` sea verificable.
-<img width="1646" height="715" alt="Captura de pantalla 2026-06-04 211253" src="https://github.com/user-attachments/assets/9d5958c7-ace4-441e-a760-53d578156150" />
+<img width="1646" height="500" alt="Captura de pantalla 2026-06-04 211253" src="https://github.com/user-attachments/assets/9d5958c7-ace4-441e-a760-53d578156150" />
 <img width="1653" height="744" alt="Captura de pantalla 2026-06-04 211307" src="https://github.com/user-attachments/assets/dc42f7e5-9493-4f84-bcb9-d6ea55cbb49d" />
 <img width="1899" height="811" alt="Captura de pantalla 2026-06-04 211210" src="https://github.com/user-attachments/assets/1e058f2e-9156-4b56-b5c5-b97df91df016" />
 <img width="1657" height="676" alt="Captura de pantalla 2026-06-04 211224" src="https://github.com/user-attachments/assets/ed1bdd55-c045-4c5c-9428-35e99efc4535" />
