@@ -104,6 +104,8 @@ La lógica de los controladores se ha testeado simulando el ciclo de vida de una
 <img width="1651" height="500" alt="Captura de pantalla 2026-06-04 211238" src="https://github.com/user-attachments/assets/c6e4f9b7-885f-45e8-aa54-5f97e58f84cd" />
 <img width="1652" height="500" alt="Captura de pantalla 2026-06-04 211324" src="https://github.com/user-attachments/assets/a86ed6ef-3026-4f5d-ac02-51bb23df6084" />
 - **Cobertura (JaCoCo):** Tras la fase de "Green", la cobertura de código cumple con los requisitos mínimos exigidos, asegurando que el 100% de las ramas lógicas críticas están cubiertas por los tests.
+<img width="1408" height="241" alt="image" src="https://github.com/user-attachments/assets/4b4fff7d-ee79-4d7d-8aec-c6355c6b8cb5" />
+
 
 ---
 
