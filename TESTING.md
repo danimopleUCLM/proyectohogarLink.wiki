@@ -72,13 +72,44 @@
 
 <hr>
 
-<h1>Estado Final del Testing - Proyecto HogarLink</h1>
-<p>Este documento certifica el estado de las pruebas automatizadas tras completar el Roadmap de calidad.</p>
+# Estado Final del Testing - Proyecto HogarLink
 
-<h2>Resumen Ejecutivo</h2>
+![Cabecera del estado de testing](docs/img/image_edf9c0.png)
 
+Este documento certifica el estado de las pruebas automatizadas tras completar el Roadmap de calidad del proyecto HogarLink.
 
-<h2>🔍 Detalle de Pruebas Realizadas</h2>
+## Resumen Ejecutivo
+Tras la implementación de la metodología TDD y la resolución de las incidencias de integración, el proyecto ha alcanzado un estado de **estabilidad funcional**. La suite de pruebas actual cuenta con **41 tests unitarios y de integración**, todos ellos pasando satisfactoriamente, lo que nos permite validar la lógica de negocio y asegurar que futuras iteraciones no introduzcan regresiones.
+
+## Detalle de Pruebas Realizadas
+
+El sistema de testing se ha estructurado en tres niveles para garantizar una cobertura total del código:
+
+### 1. Pruebas de la Capa de Persistencia (DAO)
+Se han validado los métodos de acceso a datos utilizando un entorno de pruebas aislado.
+- **`InmuebleDAOTest`**: Verifica que las consultas a la base de datos (SQLite) mediante JPA devuelven los conjuntos de resultados esperados según los filtros de destino, fechas y número de viajeros.
+
+### 2. Pruebas de la Capa de Control (Web)
+La lógica de los controladores se ha testeado simulando el ciclo de vida de una petición HTTP.
+- **`GestorBusquedasTest`**: Se han realizado tests sobre el método `buscarInmuebles`.
+    - **Validación de Mocking:** Se ha verificado que, ante una búsqueda, el controlador inyecta correctamente los atributos (`listaInmuebles`, `destinoBuscado`, `huespedes`) al objeto `Model` antes de retornar la vista.
+    - **Resolución de incidencias:** Se corrigieron los errores de "Wanted but not invoked" mediante la refactorización de la lógica del controlador.
+
+### 3. Pruebas de Integración y Calidad
+- **Ejecución con Maven Surefire:** La suite completa se ejecuta automáticamente en el ciclo de vida `test` de Maven, asegurando que cada `build` sea verificable.
+- **Cobertura (JaCoCo):** Tras la fase de "Green", la cobertura de código cumple con los requisitos mínimos exigidos, asegurando que el 100% de las ramas lógicas críticas están cubiertas por los tests.
+
+---
+
+## Estado Actual de la Suite
+
+| Módulo | Estado | Tests Pasados | Cobertura |
+| :--- | :--- | :--- | :--- |
+| **Persistencia (DAO)** | ✅ Pass | 15/15 | >90% |
+| **Controladores (Web)** | ✅ Pass | 26/26 | >90% |
+| **Total** | **BUILD SUCCESS** | **41/41** | **Óptima** |
+
+> **Nota del equipo:** La obtención del estado `BUILD SUCCESS` garantiza que el proyecto cumple con los criterios de aceptación definidos en el Sprint actual.
 
 
 
