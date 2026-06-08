@@ -95,26 +95,17 @@ La lógica de los controladores se ha testeado simulando el ciclo de vida de una
 
 ### 3. Pruebas de Integración y Calidad
 - **Ejecución con Maven Surefire:** La suite completa se ejecuta automáticamente en el ciclo de vida `test` de Maven, asegurando que cada `build` sea verificable.
-<img width="1646" height="500" alt="Captura de pantalla 2026-06-04 211253" src="https://github.com/user-attachments/assets/9d5958c7-ace4-441e-a760-53d578156150" />
-<img width="1653" height="500" alt="Captura de pantalla 2026-06-04 211307" src="https://github.com/user-attachments/assets/dc42f7e5-9493-4f84-bcb9-d6ea55cbb49d" />
-<img width="1899" height="500" alt="Captura de pantalla 2026-06-04 211210" src="https://github.com/user-attachments/assets/1e058f2e-9156-4b56-b5c5-b97df91df016" />
-<img width="1657" height="500" alt="Captura de pantalla 2026-06-04 211224" src="https://github.com/user-attachments/assets/ed1bdd55-c045-4c5c-9428-35e99efc4535" />
-<img width="1651" height="500" alt="Captura de pantalla 2026-06-04 211238" src="https://github.com/user-attachments/assets/c6e4f9b7-885f-45e8-aa54-5f97e58f84cd" />
-<img width="1652" height="500" alt="Captura de pantalla 2026-06-04 211324" src="https://github.com/user-attachments/assets/a86ed6ef-3026-4f5d-ac02-51bb23df6084" />
+<img width="2868" height="1226" alt="image" src="https://github.com/user-attachments/assets/bfdee865-c794-4e44-934a-ff7725c0ebb8" />
 
-- **Cobertura (JaCoCo):** Tras la fase de "Green", la cobertura de código cumple con los requisitos mínimos exigidos, asegurando que el 100% de las ramas lógicas críticas están cubiertas por los tests.
-<img width="1408" height="200" alt="image" src="https://github.com/user-attachments/assets/4b4fff7d-ee79-4d7d-8aec-c6355c6b8cb5" />
+
+- **Cobertura (JaCoCo):** Tras la fase de "Green", la cobertura de código cumple con los requisitos mínimos exigidos, asegurando que las ramas lógicas críticas están cubiertas por los tests.
+<img width="2240" height="422" alt="image" src="https://github.com/user-attachments/assets/83f11b80-53b6-4c69-a14c-ffd865a8284b" />
+
 
 
 ---
 
-## Estado Actual de la Suite
 
-| Módulo | Estado | Tests Pasados | Cobertura |
-| :--- | :--- | :--- | :--- |
-| **Persistencia (DAO)** | ✅ Pass | 15/15 | >90% |
-| **Controladores (Web)** | ✅ Pass | 26/26 | >90% |
-| **Total** | **BUILD SUCCESS** | **41/41** | **Óptima** |
 
 > **Nota del equipo:** La obtención del estado `BUILD SUCCESS` garantiza que el proyecto cumple con los criterios de aceptación definidos en el Sprint actual.
 
