@@ -77,7 +77,7 @@
 Este documento certifica el estado de las pruebas automatizadas tras completar el Roadmap de calidad del proyecto HogarLink.
 
 ## Resumen Ejecutivo
-Tras la implementación de la metodología TDD y la resolución de las incidencias de integración, el proyecto ha alcanzado un estado de **estabilidad funcional**. La suite de pruebas actual cuenta con **41 tests unitarios y de integración**, todos ellos pasando satisfactoriamente, lo que nos permite validar la lógica de negocio y asegurar que futuras iteraciones no introduzcan regresiones.
+Tras la implementación de la metodología TDD y la resolución de las incidencias de integración, el proyecto ha alcanzado un estado de **estabilidad funcional**. La suite de pruebas actual cuenta con **52 tests unitarios y de integración**, todos ellos pasando satisfactoriamente, lo que nos permite validar la lógica de negocio y asegurar que futuras iteraciones no introduzcan regresiones.
 
 ## Detalle de Pruebas Realizadas
 
