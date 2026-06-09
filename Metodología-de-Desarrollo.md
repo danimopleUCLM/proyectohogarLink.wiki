@@ -25,8 +25,6 @@ Como estamos desarrollando una metodología Scrum, distinguimos los siguientes r
 
 ## Control de versiones
 
-## Control de versiones
-
 **Versión 0.0.x - Inicialización del proyecto**
 
 **v0.0.0 — Subida del proyecto (24 Sept)**
@@ -257,25 +255,50 @@ Como estamos desarrollando una metodología Scrum, distinguimos los siguientes r
 **v2.1.0 — Alta de propiedades y disponibilidades (10–11 Feb)**
 
 * Acción: Implementación y corrección del flujo para registrar nuevos inmuebles.
-* Detalles: Creación de la vista para dar de alta pisos, corrección en la publicación de disponibilidades y resolución de conflictos asociados en la base de datos.
-> Archivos añadidos:
-1. form_inmueble.html
-
-* Impacto: Los propietarios ahora pueden publicar nuevas propiedades y establecer su disponibilidad correctamente en el sistema.
+* Detalles: Creación de la vista (`form_inmueble.html`) para dar de alta pisos, corrección en la publicación de disponibilidades y resolución de conflictos asociados en la base de datos.
+* Impacto: Los propietarios ahora pueden publicar nuevas propiedades y establecer su disponibilidad.
 
 **v2.1.1 — Correcciones en reservas, pagos y validaciones (10–12 Feb)**
 
 * Acción: Corrección de bugs críticos y mejora de validaciones lógicas.
-* Detalles: Se ha corregido la persistencia de las reservas y solucionado errores de integridad en el flujo de pagos. Además, se ha añadido un mensaje de error preventivo cuando un propietario intenta alquilar su propia disponibilidad.
-* Impacto: Mayor robustez en el núcleo de la aplicación, evitando estados inconsistentes en la base de datos y mejorando el control de errores.
+* Detalles: Corrección en persistencia de reservas y errores de integridad en el flujo de pagos. Adición de validación visual (mensaje de error) si un propietario intenta alquilar su propia propiedad.
+* Impacto: Mayor robustez en el núcleo de la aplicación.
 
 **Versión 2.2.x — Mejoras de Búsqueda y UX**
 
 **v2.2.0 — Mejoras en el buscador y detalle de direcciones (2 Mar)**
 
 * Acción: Optimización de los filtros de búsqueda y presentación de datos.
-* Detalles: El buscador ahora permite filtrar por fechas específicas y número de viajeros. También se ha mejorado el desglose de las direcciones de los inmuebles para mayor claridad.
-* Impacto: Mejora significativa en la experiencia del usuario (inquilino), permitiendo encontrar alojamiento de forma más rápida y precisa.
+* Detalles: Implementación de filtro por fechas y viajeros en el buscador, y desglose más claro de las direcciones.
+* Impacto: Mejora significativa en la experiencia de usuario (UX) para los inquilinos.
+
+---
+
+**Versión 2.3.x — Calidad de Software: TDD y Clean Code**
+
+**v2.3.0 — Implementación TDD en GestorReservas (4 Jun)**
+
+* Acción: Aplicación de Test-Driven Development (TDD) para validar la lógica de reservas.
+* Detalles: Creación de los 16 Casos de Prueba (CP) en `GestorReservasTest`. Se logró la "Fase Verde" completa seguida de una refactorización de las pruebas.
+* Impacto: Cobertura exhaustiva de la lógica de negocio, asegurando que todos los escenarios de reserva responden exactamente como se espera.
+
+**v2.3.1 — Mantenibilidad y Corrección de Code Smells (8 Jun)**
+
+* Acción: Refactorización general enfocada en la calidad del código (Maintainability).
+* Detalles: 
+    * Renombrado de paquetes para cumplir con las convenciones de Java (de `DAO` a `dao`).
+    * Corrección de visibilidad de constructores.
+    * Refactorización de métodos estáticos y métodos que devolvían siempre el mismo valor (especialmente en `GestorReservas`).
+    * Solución de *issues* restantes marcados por herramientas de análisis estático.
+* Impacto: Código más limpio, estandarizado y fácil de mantener a futuro, eliminando deuda técnica.
+
+**Versión 3.0.0 — Entrega Final**
+
+**v3.0.0 — Puesta en Producción Final (9 Jun)**
+
+* Acción: Despliegue de la versión definitiva del proyecto.
+* Detalles: Código congelado con todas las funcionalidades core activas, base de datos estable, tests en verde y código refactorizado.
+* Impacto: Versión final preparada para la defensa y evaluación.
 
 ---
 
@@ -284,31 +307,28 @@ Como estamos desarrollando una metodología Scrum, distinguimos los siguientes r
 | Versión | Fecha | Descripción breve | Impacto |
 |:--------:|:------:|:------------------|:--------|
 | **0.0.0** | 24 Sept | Subida inicial desde Eclipse | Base del proyecto |
-| **0.0.1** | 24 Sept | .gitignore | Configuración del repo |
-| **0.0.2** | 24 Sept | README inicial | Documentación |
 | **0.1.0** | 29 Sept | WebController + inicio.html | Primera vista funcional |
 | **0.2.0** | 29 Sept | Entidad Greeting + rutas `/greeting` | Formularios y resultados |
 | **0.3.0** | 1 Oct | Integración MongoDB | Dependencias nuevas |
 | **0.4.0** | 2 Oct | CRUD parcial con User | Nueva funcionalidad |
 | **0.4.2** | 2 Oct | Conexión MongoDB Atlas | Ejecución en la nube |
 | **0.5.0** | 2 Oct | Formulario prueba + conexión DB | Integración de datos |
-| **0.5.1** | 14 Oct | Actualización README (sprints) | Documentación |
-| **0.6.0** | 23 Oct | Migración y configuración SQLite | Cambio de base de datos |
-| **0.6.1** | 23 Oct | Modificación de '.gitignore' | Mantenimiento del repositorio |
+| **0.6.0** | 23 Oct | Migración a SQLite | Cambio de base de datos |
 | **1.0.0** | 26 Oct | Puesta en producción (Fase 1) | Hito intermedio |
 | **1.1.0** | 24 Nov | Entidades y Tablas BD | Modelo de datos completo |
 | **1.1.1** | 24 Nov | Implementación DAOs | Capa de persistencia |
 | **1.2.0** | 28 Nov | Controllers REST/MVC | Lógica del servidor |
 | **1.2.1** | 1 Dec | Vistas HTML + Login | Integración Front-Back |
 | **1.3.0** | 3 Dec | Reservas y Solicitudes | Funcionalidad Core completa |
-| **1.3.1** | 9 Dec | UI Final + Lista Deseos | Finalización Frontend |
 | **1.4.0** | 14 Dec | Tests JUnit y Cobertura | QA y Testing |
-| **1.4.1** | 15 Dec | Informes Surefire | Documentación de pruebas |
 | **1.5.0** | 18 Dec | Refactorización y Hotfixes | Código limpio |
-| **2.0.0** | 21 Dec | Puesta en producción (1ª Entrega) | Entrega del proyecto |
+| **2.0.0** | 21 Dec | Puesta en producción (1ª Entrega) | Entrega intermedia |
 | **2.1.0** | 11 Feb | Alta de inmuebles y disponibilidades | Funcionalidad Propietarios |
 | **2.1.1** | 12 Feb | Fix persistencia, pagos y validación | Resolución de Bugs Core |
 | **2.2.0** | 2 Mar | Mejora en buscador y direcciones | Optimización UX/Búsqueda |
+| **2.3.0** | 4 Jun | Implementación TDD en GestorReservas | Validación de negocio |
+| **2.3.1** | 8 Jun | Code Smells y Mantenibilidad | Calidad del código (Clean Code)|
+| **3.0.0** | 9 Jun | **Puesta en producción final** | **Entrega definitiva** |
 ## Pruebas y validación
 
 Cada semana se realizan pruebas de las nuevas funcionalidades para detectar y corregir errores.
